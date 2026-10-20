@@ -1,0 +1,10 @@
+file_format: "1"
+id: holykeebs_sweep
+name: Holykeebs Sweeq
+type: shield
+url: https://github.com/holykeebs/qmk_firmware/tree/hk-master/keyboards/holykeebs/sweeq
+requires: [pro_micro]
+features: [keys]
+siblings:
+  - holykeebs_sweep_left
+  - holykeebs_sweep_right

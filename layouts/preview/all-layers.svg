@@ -1,0 +1,697 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="2140" viewBox="0 0 1960 2140">
+<style>text{font-family:"DejaVu Sans",sans-serif;fill:#25354b}.heading{font-size:28px;font-weight:bold}.small{font-size:16px;fill:#53647b}.hold{font-size:11px;fill:#43546b}</style>
+<rect width="1960" height="2140" fill="#f4f6fa"/>
+<text x="32" y="49" font-size="34" class="heading" text-anchor="start">SWEEQ / COLEMAK + SELENIUM</text>
+<text x="34" y="83" font-size="20" class="small" text-anchor="start">COLEMAK · 34 KEYS · SIX LAYERS · HOME-ROW MODS</text>
+<text x="34" y="114" font-size="20" class="small" text-anchor="start">Top = tap · Bottom = hold / Shift · — = inactive · ▽ = transparent</text>
+<g id="layer-base"><rect x="28" y="140" width="924" height="472" rx="20" fill="#fff" stroke="#dce3ed"/>
+<text x="50" y="179" font-size="20" class="heading" text-anchor="start">00  BASE</text>
+<text x="50" y="207" font-size="20" class="small" text-anchor="start">Default typing · Colemak · home-row modifiers</text>
+<g><title>Position 0: F </title><rect x="192" y="224" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="225" y="265" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F</text>
+</g>
+<g><title>Position 1: U </title><rect x="682" y="224" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="715" y="265" font-size="26" class="" text-anchor="middle" style="fill:#25354B">U</text>
+</g>
+<g><title>Position 2: P </title><rect x="262" y="243.6" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="295" y="284.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">P</text>
+</g>
+<g><title>Position 3: L </title><rect x="612" y="243.6" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="645" y="284.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">L</text>
+</g>
+<g><title>Position 4: W </title><rect x="122" y="245.7" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="155" y="286.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">W</text>
+</g>
+<g><title>Position 5: Y </title><rect x="752" y="245.7" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="785" y="286.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">Y</text>
+</g>
+<g><title>Position 6: G </title><rect x="332" y="253.4" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="365" y="294.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">G</text>
+</g>
+<g><title>Position 7: J </title><rect x="542" y="253.4" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="575" y="294.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">J</text>
+</g>
+<g><title>Position 8: Q </title><rect x="52" y="289.1" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="85" y="330.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">Q</text>
+</g>
+<g><title>Position 9: &#x27; Shift: &quot;</title><rect x="822" y="289.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="855" y="317.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&#x27;</text>
+<text x="855" y="340.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">Shift: &quot;</text>
+</g>
+<g><title>Position 10: S hold Ctrl</title><rect x="192" y="294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="225" y="322" font-size="26" class="" text-anchor="middle" style="fill:#25354B">S</text>
+<text x="225" y="345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 11: E hold Ctrl</title><rect x="682" y="294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="715" y="322" font-size="26" class="" text-anchor="middle" style="fill:#25354B">E</text>
+<text x="715" y="345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 12: T hold Shift</title><rect x="262" y="313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="295" y="341.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">T</text>
+<text x="295" y="364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 13: N hold Shift</title><rect x="612" y="313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="645" y="341.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">N</text>
+<text x="645" y="364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 14: R hold Alt</title><rect x="122" y="315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="155" y="343.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">R</text>
+<text x="155" y="366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 15: I hold Alt</title><rect x="752" y="315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="785" y="343.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">I</text>
+<text x="785" y="366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 16: D </title><rect x="332" y="323.4" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="365" y="364.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">D</text>
+</g>
+<g><title>Position 17: H </title><rect x="542" y="323.4" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="575" y="364.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">H</text>
+</g>
+<g><title>Position 18: A hold GUI</title><rect x="52" y="359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="85" y="387.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">A</text>
+<text x="85" y="410.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 19: O hold GUI</title><rect x="822" y="359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="855" y="387.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">O</text>
+<text x="855" y="410.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 20: C </title><rect x="192" y="364" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="225" y="405" font-size="26" class="" text-anchor="middle" style="fill:#25354B">C</text>
+</g>
+<g><title>Position 21: , / &lt; </title><rect x="682" y="364" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="715" y="405" font-size="15" class="" text-anchor="middle" style="fill:#25354B">, / &lt;</text>
+</g>
+<g><title>Position 22: V </title><rect x="262" y="383.6" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="295" y="424.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">V</text>
+</g>
+<g><title>Position 23: M </title><rect x="612" y="383.6" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="645" y="424.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">M</text>
+</g>
+<g><title>Position 24: X </title><rect x="122" y="385.7" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="155" y="426.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">X</text>
+</g>
+<g><title>Position 25: . / &gt; </title><rect x="752" y="385.7" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="785" y="426.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">. / &gt;</text>
+</g>
+<g><title>Position 26: B </title><rect x="332" y="393.4" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="365" y="434.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">B</text>
+</g>
+<g><title>Position 27: K </title><rect x="542" y="393.4" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="575" y="434.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">K</text>
+</g>
+<g><title>Position 28: Z </title><rect x="52" y="429.1" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="85" y="470.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">Z</text>
+</g>
+<g><title>Position 29: / / ? </title><rect x="822" y="429.1" width="66" height="66" rx="10" fill="#FFFFFF" stroke="#d6dee9"/>
+<text x="855" y="470.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">/ / ?</text>
+</g>
+<g><title>Position 30: Bksp hold Num</title><rect x="297" y="486.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="330" y="514.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Bksp</text>
+<text x="330" y="537.5" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Num</text>
+</g>
+<g><title>Position 31: Space hold Sym</title><rect x="577" y="486.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="610" y="514.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Space</text>
+<text x="610" y="537.5" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Sym</text>
+</g>
+<g><title>Position 32: Enter hold Fun</title><rect x="367" y="504" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="400" y="532" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Enter</text>
+<text x="400" y="555" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Fun</text>
+</g>
+<g><title>Position 33: Tab hold Nav</title><rect x="507" y="504" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="540" y="532" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Tab</text>
+<text x="540" y="555" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Nav</text>
+</g>
+</g>
+<g id="layer-fun"><rect x="1008" y="140" width="924" height="472" rx="20" fill="#fff" stroke="#dce3ed"/>
+<text x="1030" y="179" font-size="20" class="heading" text-anchor="start">01  FUNCTION</text>
+<text x="1030" y="207" font-size="20" class="small" text-anchor="start">Hold left inner Enter · Selenium Fn/Media</text>
+<g><title>Position 0: F3 </title><rect x="1172" y="224" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1205" y="265" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F3</text>
+</g>
+<g><title>Position 1: Vol + </title><rect x="1662" y="224" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1695" y="265" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Vol +</text>
+</g>
+<g><title>Position 2: F4 </title><rect x="1242" y="243.6" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1275" y="284.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F4</text>
+</g>
+<g><title>Position 3: Next </title><rect x="1592" y="243.6" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1625" y="284.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Next</text>
+</g>
+<g><title>Position 4: F2 </title><rect x="1102" y="245.7" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1135" y="286.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F2</text>
+</g>
+<g><title>Position 5: Bri + </title><rect x="1732" y="245.7" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1765" y="286.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Bri +</text>
+</g>
+<g><title>Position 6: — </title><rect x="1312" y="253.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="294.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 7: BT2 </title><rect x="1522" y="253.4" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1555" y="294.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">BT2</text>
+</g>
+<g><title>Position 8: F1 </title><rect x="1032" y="289.1" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1065" y="330.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F1</text>
+</g>
+<g><title>Position 9: Del </title><rect x="1802" y="289.1" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1835" y="330.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Del</text>
+</g>
+<g><title>Position 10: F7 hold Ctrl</title><rect x="1172" y="294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1205" y="322" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F7</text>
+<text x="1205" y="345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 11: Mute hold Ctrl</title><rect x="1662" y="294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1695" y="322" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Mute</text>
+<text x="1695" y="345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 12: F8 hold Shift</title><rect x="1242" y="313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1275" y="341.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F8</text>
+<text x="1275" y="364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 13: Play hold Shift</title><rect x="1592" y="313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1625" y="341.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Play</text>
+<text x="1625" y="364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 14: F6 hold Alt</title><rect x="1102" y="315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1135" y="343.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F6</text>
+<text x="1135" y="366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 15: Lock hold Alt</title><rect x="1732" y="315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1765" y="343.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Lock</text>
+<text x="1765" y="366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 16: ScrLk </title><rect x="1312" y="323.4" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1345" y="364.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">ScrLk</text>
+</g>
+<g><title>Position 17: BT1 Shift: clear</title><rect x="1522" y="323.4" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1555" y="351.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">BT1</text>
+<text x="1555" y="374.4" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">Shift: clear</text>
+</g>
+<g><title>Position 18: F5 hold GUI</title><rect x="1032" y="359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1065" y="387.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F5</text>
+<text x="1065" y="410.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 19: PrtSc hold GUI</title><rect x="1802" y="359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1835" y="387.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">PrtSc</text>
+<text x="1835" y="410.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 20: F11 </title><rect x="1172" y="364" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1205" y="405" font-size="15" class="" text-anchor="middle" style="fill:#25354B">F11</text>
+</g>
+<g><title>Position 21: Vol − </title><rect x="1662" y="364" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1695" y="405" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Vol −</text>
+</g>
+<g><title>Position 22: F12 </title><rect x="1242" y="383.6" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1275" y="424.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">F12</text>
+</g>
+<g><title>Position 23: Prev </title><rect x="1592" y="383.6" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1625" y="424.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Prev</text>
+</g>
+<g><title>Position 24: F10 </title><rect x="1102" y="385.7" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1135" y="426.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">F10</text>
+</g>
+<g><title>Position 25: Bri − </title><rect x="1732" y="385.7" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1765" y="426.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Bri −</text>
+</g>
+<g><title>Position 26: Pause </title><rect x="1312" y="393.4" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1345" y="434.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Pause</text>
+</g>
+<g><title>Position 27: BT0 </title><rect x="1522" y="393.4" width="66" height="66" rx="10" fill="#D8ECF9" stroke="#d6dee9"/>
+<text x="1555" y="434.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">BT0</text>
+</g>
+<g><title>Position 28: F9 </title><rect x="1032" y="429.1" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="1065" y="470.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">F9</text>
+</g>
+<g><title>Position 29: Ins </title><rect x="1802" y="429.1" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1835" y="470.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Ins</text>
+</g>
+<g><title>Position 30: Del </title><rect x="1277" y="486.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1310" y="527.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Del</text>
+</g>
+<g><title>Position 31: Space </title><rect x="1557" y="486.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1590" y="527.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Space</text>
+</g>
+<g><title>Position 32: — </title><rect x="1347" y="504" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1380" y="545" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 33: Tab </title><rect x="1487" y="504" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1520" y="545" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Tab</text>
+</g>
+</g>
+<g id="layer-sym"><rect x="28" y="640" width="924" height="472" rx="20" fill="#fff" stroke="#dce3ed"/>
+<text x="50" y="679" font-size="20" class="heading" text-anchor="start">02  SYMBOLS</text>
+<text x="50" y="707" font-size="20" class="small" text-anchor="start">Hold right outer Space · Shifted NumRow and aligned punctuation</text>
+<g><title>Position 0: { </title><rect x="192" y="724" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="225" y="765" font-size="26" class="" text-anchor="middle" style="fill:#25354B">{</text>
+</g>
+<g><title>Position 1: [ </title><rect x="682" y="724" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="715" y="765" font-size="26" class="" text-anchor="middle" style="fill:#25354B">[</text>
+</g>
+<g><title>Position 2: } </title><rect x="262" y="743.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="295" y="784.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">}</text>
+</g>
+<g><title>Position 3: ; </title><rect x="612" y="743.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="645" y="784.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">;</text>
+</g>
+<g><title>Position 4: = </title><rect x="122" y="745.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="155" y="786.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">=</text>
+</g>
+<g><title>Position 5: ] </title><rect x="752" y="745.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="785" y="786.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">]</text>
+</g>
+<g><title>Position 6: ` </title><rect x="332" y="753.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="365" y="794.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">`</text>
+</g>
+<g><title>Position 7: \ </title><rect x="542" y="753.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="575" y="794.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">\</text>
+</g>
+<g><title>Position 8: - </title><rect x="52" y="789.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="85" y="830.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">-</text>
+</g>
+<g><title>Position 9: &#x27; </title><rect x="822" y="789.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="855" y="830.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&#x27;</text>
+</g>
+<g><title>Position 10: # hold Ctrl</title><rect x="192" y="794" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="225" y="822" font-size="26" class="" text-anchor="middle" style="fill:#25354B">#</text>
+<text x="225" y="845" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 11: * hold Ctrl</title><rect x="682" y="794" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="715" y="822" font-size="26" class="" text-anchor="middle" style="fill:#25354B">*</text>
+<text x="715" y="845" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 12: $ hold Shift</title><rect x="262" y="813.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="295" y="841.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">$</text>
+<text x="295" y="864.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 13: &amp; hold Shift</title><rect x="612" y="813.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="645" y="841.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&amp;</text>
+<text x="645" y="864.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 14: @ hold Alt</title><rect x="122" y="815.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="155" y="843.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">@</text>
+<text x="155" y="866.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 15: ( hold Alt</title><rect x="752" y="815.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="785" y="843.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">(</text>
+<text x="785" y="866.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 16: % </title><rect x="332" y="823.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="365" y="864.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">%</text>
+</g>
+<g><title>Position 17: ^ </title><rect x="542" y="823.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="575" y="864.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">^</text>
+</g>
+<g><title>Position 18: ! hold GUI</title><rect x="52" y="859.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="85" y="887.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">!</text>
+<text x="85" y="910.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 19: ) hold GUI</title><rect x="822" y="859.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="855" y="887.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">)</text>
+<text x="855" y="910.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 20: _ </title><rect x="192" y="864" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="225" y="905" font-size="26" class="" text-anchor="middle" style="fill:#25354B">_</text>
+</g>
+<g><title>Position 21: &lt; </title><rect x="682" y="864" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="715" y="905" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&lt;</text>
+</g>
+<g><title>Position 22: + </title><rect x="262" y="883.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="295" y="924.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">+</text>
+</g>
+<g><title>Position 23: : </title><rect x="612" y="883.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="645" y="924.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">:</text>
+</g>
+<g><title>Position 24: &quot; </title><rect x="122" y="885.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="155" y="926.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&quot;</text>
+</g>
+<g><title>Position 25: &gt; </title><rect x="752" y="885.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="785" y="926.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&gt;</text>
+</g>
+<g><title>Position 26: | </title><rect x="332" y="893.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="365" y="934.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">|</text>
+</g>
+<g><title>Position 27: ? </title><rect x="542" y="893.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="575" y="934.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">?</text>
+</g>
+<g><title>Position 28: ~ </title><rect x="52" y="929.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="85" y="970.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">~</text>
+</g>
+<g><title>Position 29: / </title><rect x="822" y="929.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="855" y="970.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">/</text>
+</g>
+<g><title>Position 30: Bksp </title><rect x="297" y="986.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="330" y="1027.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Bksp</text>
+</g>
+<g><title>Position 31: — </title><rect x="577" y="986.5" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="610" y="1027.5" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 32: Space </title><rect x="367" y="1004" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="400" y="1045" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Space</text>
+</g>
+<g><title>Position 33: Tab </title><rect x="507" y="1004" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="540" y="1045" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Tab</text>
+</g>
+</g>
+<g id="layer-nav"><rect x="1008" y="640" width="924" height="472" rx="20" fill="#fff" stroke="#dce3ed"/>
+<text x="1030" y="679" font-size="20" class="heading" text-anchor="start">03  NAVIGATION</text>
+<text x="1030" y="707" font-size="20" class="small" text-anchor="start">Hold right inner Tab · Home-row mods + plain arrows</text>
+<g><title>Position 0: — </title><rect x="1172" y="724" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1205" y="765" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 1: PgUp </title><rect x="1662" y="724" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1695" y="765" font-size="15" class="" text-anchor="middle" style="fill:#25354B">PgUp</text>
+</g>
+<g><title>Position 2: — </title><rect x="1242" y="743.6" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1275" y="784.6" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 3: PgDn </title><rect x="1592" y="743.6" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1625" y="784.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">PgDn</text>
+</g>
+<g><title>Position 4: — </title><rect x="1102" y="745.7" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1135" y="786.7" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 5: End </title><rect x="1732" y="745.7" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1765" y="786.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">End</text>
+</g>
+<g><title>Position 6: — </title><rect x="1312" y="753.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="794.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 7: Home </title><rect x="1522" y="753.4" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1555" y="794.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Home</text>
+</g>
+<g><title>Position 8: — </title><rect x="1032" y="789.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1065" y="830.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 9: Del </title><rect x="1802" y="789.1" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1835" y="830.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Del</text>
+</g>
+<g><title>Position 10: Ctrl </title><rect x="1172" y="794" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1205" y="835" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Ctrl</text>
+</g>
+<g><title>Position 11: ↑ </title><rect x="1662" y="794" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1695" y="835" font-size="26" class="" text-anchor="middle" style="fill:#25354B">↑</text>
+</g>
+<g><title>Position 12: Shift </title><rect x="1242" y="813.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1275" y="854.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Shift</text>
+</g>
+<g><title>Position 13: ↓ </title><rect x="1592" y="813.6" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1625" y="854.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">↓</text>
+</g>
+<g><title>Position 14: Alt </title><rect x="1102" y="815.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1135" y="856.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Alt</text>
+</g>
+<g><title>Position 15: → </title><rect x="1732" y="815.7" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1765" y="856.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">→</text>
+</g>
+<g><title>Position 16: — </title><rect x="1312" y="823.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="864.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 17: ← </title><rect x="1522" y="823.4" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1555" y="864.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">←</text>
+</g>
+<g><title>Position 18: GUI </title><rect x="1032" y="859.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1065" y="900.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">GUI</text>
+</g>
+<g><title>Position 19: PrtSc </title><rect x="1802" y="859.1" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1835" y="900.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">PrtSc</text>
+</g>
+<g><title>Position 20: — </title><rect x="1172" y="864" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1205" y="905" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 21: — </title><rect x="1662" y="864" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1695" y="905" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 22: — </title><rect x="1242" y="883.6" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1275" y="924.6" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 23: — </title><rect x="1592" y="883.6" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1625" y="924.6" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 24: — </title><rect x="1102" y="885.7" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1135" y="926.7" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 25: — </title><rect x="1732" y="885.7" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1765" y="926.7" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 26: — </title><rect x="1312" y="893.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="934.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 27: — </title><rect x="1522" y="893.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1555" y="934.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 28: — </title><rect x="1032" y="929.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1065" y="970.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 29: — </title><rect x="1802" y="929.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1835" y="970.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 30: Bksp </title><rect x="1277" y="986.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1310" y="1027.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Bksp</text>
+</g>
+<g><title>Position 31: Space </title><rect x="1557" y="986.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1590" y="1027.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Space</text>
+</g>
+<g><title>Position 32: Enter </title><rect x="1347" y="1004" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1380" y="1045" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Enter</text>
+</g>
+<g><title>Position 33: — </title><rect x="1487" y="1004" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1520" y="1045" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+</g>
+<g id="layer-num"><rect x="28" y="1140" width="924" height="472" rx="20" fill="#fff" stroke="#dce3ed"/>
+<text x="50" y="1179" font-size="20" class="heading" text-anchor="start">04  NUMBERS</text>
+<text x="50" y="1207" font-size="20" class="small" text-anchor="start">Hold left outer Backspace · Selenium NumRow</text>
+<g><title>Position 0: # </title><rect x="192" y="1224" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="225" y="1265" font-size="26" class="" text-anchor="middle" style="fill:#25354B">#</text>
+</g>
+<g><title>Position 1: * </title><rect x="682" y="1224" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="715" y="1265" font-size="26" class="" text-anchor="middle" style="fill:#25354B">*</text>
+</g>
+<g><title>Position 2: $ </title><rect x="262" y="1243.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="295" y="1284.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">$</text>
+</g>
+<g><title>Position 3: &amp; </title><rect x="612" y="1243.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="645" y="1284.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&amp;</text>
+</g>
+<g><title>Position 4: @ </title><rect x="122" y="1245.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="155" y="1286.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">@</text>
+</g>
+<g><title>Position 5: ( </title><rect x="752" y="1245.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="785" y="1286.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">(</text>
+</g>
+<g><title>Position 6: % </title><rect x="332" y="1253.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="365" y="1294.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">%</text>
+</g>
+<g><title>Position 7: ^ </title><rect x="542" y="1253.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="575" y="1294.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">^</text>
+</g>
+<g><title>Position 8: ! </title><rect x="52" y="1289.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="85" y="1330.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">!</text>
+</g>
+<g><title>Position 9: ) </title><rect x="822" y="1289.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="855" y="1330.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">)</text>
+</g>
+<g><title>Position 10: 3 hold Ctrl</title><rect x="192" y="1294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="225" y="1322" font-size="26" class="" text-anchor="middle" style="fill:#25354B">3</text>
+<text x="225" y="1345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 11: 8 hold Ctrl</title><rect x="682" y="1294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="715" y="1322" font-size="26" class="" text-anchor="middle" style="fill:#25354B">8</text>
+<text x="715" y="1345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Ctrl</text>
+</g>
+<g><title>Position 12: 4 hold Shift</title><rect x="262" y="1313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="295" y="1341.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">4</text>
+<text x="295" y="1364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 13: 7 hold Shift</title><rect x="612" y="1313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="645" y="1341.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">7</text>
+<text x="645" y="1364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Shift</text>
+</g>
+<g><title>Position 14: 2 hold Alt</title><rect x="122" y="1315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="155" y="1343.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">2</text>
+<text x="155" y="1366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 15: 9 hold Alt</title><rect x="752" y="1315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="785" y="1343.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">9</text>
+<text x="785" y="1366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold Alt</text>
+</g>
+<g><title>Position 16: 5 </title><rect x="332" y="1323.4" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="365" y="1364.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">5</text>
+</g>
+<g><title>Position 17: 6 </title><rect x="542" y="1323.4" width="66" height="66" rx="10" fill="#E7DFFF" stroke="#d6dee9"/>
+<text x="575" y="1364.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">6</text>
+</g>
+<g><title>Position 18: 1 hold GUI</title><rect x="52" y="1359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="85" y="1387.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">1</text>
+<text x="85" y="1410.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 19: 0 hold GUI</title><rect x="822" y="1359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="855" y="1387.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">0</text>
+<text x="855" y="1410.1" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">hold GUI</text>
+</g>
+<g><title>Position 20: - </title><rect x="192" y="1364" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="225" y="1405" font-size="26" class="" text-anchor="middle" style="fill:#25354B">-</text>
+</g>
+<g><title>Position 21: , </title><rect x="682" y="1364" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="715" y="1405" font-size="26" class="" text-anchor="middle" style="fill:#25354B">,</text>
+</g>
+<g><title>Position 22: = </title><rect x="262" y="1383.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="295" y="1424.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">=</text>
+</g>
+<g><title>Position 23: : </title><rect x="612" y="1383.6" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="645" y="1424.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">:</text>
+</g>
+<g><title>Position 24: &#x27; </title><rect x="122" y="1385.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="155" y="1426.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">&#x27;</text>
+</g>
+<g><title>Position 25: . </title><rect x="752" y="1385.7" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="785" y="1426.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">.</text>
+</g>
+<g><title>Position 26: \ </title><rect x="332" y="1393.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="365" y="1434.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">\</text>
+</g>
+<g><title>Position 27: / </title><rect x="542" y="1393.4" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="575" y="1434.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">/</text>
+</g>
+<g><title>Position 28: ` </title><rect x="52" y="1429.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="85" y="1470.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">`</text>
+</g>
+<g><title>Position 29: / </title><rect x="822" y="1429.1" width="66" height="66" rx="10" fill="#F9DCE8" stroke="#d6dee9"/>
+<text x="855" y="1470.1" font-size="26" class="" text-anchor="middle" style="fill:#25354B">/</text>
+</g>
+<g><title>Position 30: — </title><rect x="297" y="1486.5" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="330" y="1527.5" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 31: Space </title><rect x="577" y="1486.5" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="610" y="1527.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Space</text>
+</g>
+<g><title>Position 32: Enter </title><rect x="367" y="1504" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="400" y="1545" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Enter</text>
+</g>
+<g><title>Position 33: Tab </title><rect x="507" y="1504" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="540" y="1545" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Tab</text>
+</g>
+</g>
+<g id="layer-mouse"><rect x="1008" y="1140" width="924" height="472" rx="20" fill="#fff" stroke="#dce3ed"/>
+<text x="1030" y="1179" font-size="20" class="heading" text-anchor="start">05  MOUSE</text>
+<text x="1030" y="1207" font-size="20" class="small" text-anchor="start">Tap both outer thumbs · Toggle Mouse / Base</text>
+<g><title>Position 0: — </title><rect x="1172" y="1224" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1205" y="1265" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 1: Copy </title><rect x="1662" y="1224" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1695" y="1265" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Copy</text>
+</g>
+<g><title>Position 2: — </title><rect x="1242" y="1243.6" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1275" y="1284.6" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 3: Paste </title><rect x="1592" y="1243.6" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1625" y="1284.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Paste</text>
+</g>
+<g><title>Position 4: — </title><rect x="1102" y="1245.7" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1135" y="1286.7" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 5: Cut </title><rect x="1732" y="1245.7" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1765" y="1286.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Cut</text>
+</g>
+<g><title>Position 6: — </title><rect x="1312" y="1253.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="1294.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 7: Redo </title><rect x="1522" y="1253.4" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1555" y="1294.4" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Redo</text>
+</g>
+<g><title>Position 8: — </title><rect x="1032" y="1289.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1065" y="1330.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 9: Undo </title><rect x="1802" y="1289.1" width="66" height="66" rx="10" fill="#FFE8B7" stroke="#d6dee9"/>
+<text x="1835" y="1330.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Undo</text>
+</g>
+<g><title>Position 10: Ctrl </title><rect x="1172" y="1294" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1205" y="1335" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Ctrl</text>
+</g>
+<g><title>Position 11: ↑ pointer</title><rect x="1662" y="1294" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1695" y="1322" font-size="26" class="" text-anchor="middle" style="fill:#25354B">↑</text>
+<text x="1695" y="1345" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">pointer</text>
+</g>
+<g><title>Position 12: Shift </title><rect x="1242" y="1313.6" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1275" y="1354.6" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Shift</text>
+</g>
+<g><title>Position 13: ↓ pointer</title><rect x="1592" y="1313.6" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1625" y="1341.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">↓</text>
+<text x="1625" y="1364.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">pointer</text>
+</g>
+<g><title>Position 14: Alt </title><rect x="1102" y="1315.7" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1135" y="1356.7" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Alt</text>
+</g>
+<g><title>Position 15: → pointer</title><rect x="1732" y="1315.7" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1765" y="1343.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">→</text>
+<text x="1765" y="1366.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">pointer</text>
+</g>
+<g><title>Position 16: — </title><rect x="1312" y="1323.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="1364.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 17: ← pointer</title><rect x="1522" y="1323.4" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1555" y="1351.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">←</text>
+<text x="1555" y="1374.4" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">pointer</text>
+</g>
+<g><title>Position 18: GUI </title><rect x="1032" y="1359.1" width="66" height="66" rx="10" fill="#DAE7FF" stroke="#d6dee9"/>
+<text x="1065" y="1400.1" font-size="15" class="" text-anchor="middle" style="fill:#25354B">GUI</text>
+</g>
+<g><title>Position 19: — </title><rect x="1802" y="1359.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1835" y="1400.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 20: — </title><rect x="1172" y="1364" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1205" y="1405" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 21: ↑ wheel</title><rect x="1662" y="1364" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1695" y="1392" font-size="26" class="" text-anchor="middle" style="fill:#25354B">↑</text>
+<text x="1695" y="1415" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">wheel</text>
+</g>
+<g><title>Position 22: — </title><rect x="1242" y="1383.6" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1275" y="1424.6" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 23: ↓ wheel</title><rect x="1592" y="1383.6" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1625" y="1411.6" font-size="26" class="" text-anchor="middle" style="fill:#25354B">↓</text>
+<text x="1625" y="1434.6" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">wheel</text>
+</g>
+<g><title>Position 24: — </title><rect x="1102" y="1385.7" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1135" y="1426.7" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 25: → wheel</title><rect x="1732" y="1385.7" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1765" y="1413.7" font-size="26" class="" text-anchor="middle" style="fill:#25354B">→</text>
+<text x="1765" y="1436.7" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">wheel</text>
+</g>
+<g><title>Position 26: — </title><rect x="1312" y="1393.4" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1345" y="1434.4" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 27: ← wheel</title><rect x="1522" y="1393.4" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1555" y="1421.4" font-size="26" class="" text-anchor="middle" style="fill:#25354B">←</text>
+<text x="1555" y="1444.4" font-size="20" class="hold" text-anchor="middle" style="fill:#25354B">wheel</text>
+</g>
+<g><title>Position 28: — </title><rect x="1032" y="1429.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1065" y="1470.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 29: — </title><rect x="1802" y="1429.1" width="66" height="66" rx="10" fill="#EBEEF3" stroke="#d6dee9"/>
+<text x="1835" y="1470.1" font-size="26" class="" text-anchor="middle" style="fill:#96a1af">—</text>
+</g>
+<g><title>Position 30: LClick </title><rect x="1277" y="1486.5" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1310" y="1527.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">LClick</text>
+</g>
+<g><title>Position 31: RClick </title><rect x="1557" y="1486.5" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1590" y="1527.5" font-size="15" class="" text-anchor="middle" style="fill:#25354B">RClick</text>
+</g>
+<g><title>Position 32: MClick </title><rect x="1347" y="1504" width="66" height="66" rx="10" fill="#D9F0D5" stroke="#d6dee9"/>
+<text x="1380" y="1545" font-size="15" class="" text-anchor="middle" style="fill:#25354B">MClick</text>
+</g>
+<g><title>Position 33: Base </title><rect x="1487" y="1504" width="66" height="66" rx="10" fill="#CDEDE5" stroke="#d6dee9"/>
+<text x="1520" y="1545" font-size="15" class="" text-anchor="middle" style="fill:#25354B">Base</text>
+</g>
+</g>
+<g id="combos"><rect x="28" y="1640" width="924" height="472" rx="20" fill="#e9eff8" stroke="#dce3ed"/>
+<text x="50" y="1679" font-size="20" class="heading" text-anchor="start">COMBOS</text>
+<text x="50" y="1707" font-size="20" class="small" text-anchor="start">Base key positions · active layers shown per combo</text>
+<text x="50" y="1750" font-size="20" class="" text-anchor="start">W + F → Esc [Base]</text>
+<text x="50" y="1788" font-size="20" class="" text-anchor="start">F + P → ! [Base]</text>
+<text x="50" y="1826" font-size="20" class="" text-anchor="start">W + F + P → Caps Lock [Base]</text>
+<text x="50" y="1864" font-size="20" class="" text-anchor="start">Bksp + Space → Toggle Mouse [Base / Mouse]</text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+config SWEEP_POWER
+    bool "Sweeq local four-key travel sleep and guarded wake"
+    default y
+    depends on DT_HAS_ZMK_KSCAN_SWEEP_POWER_ENABLED
+    depends on ZMK_SPLIT && SETTINGS && SOC_NRF52840 && HAS_POWEROFF
+    select ZMK_PM_SOFT_OFF
+    help
+      Each half sleeps after holding only local row 1 columns 0-3 for
+      one second and releasing them. A persistent travel lock validates
+      the same chord with debounced GPIO readings before starting Bluetooth
+      or USB after a key wake.

@@ -1,0 +1,604 @@
+[
+  {
+    "name": "Colemak · Base",
+    "author": "ChuseCubr",
+    "copyright": "Copyright 2023 ChuseCubr",
+    "license": "GPL-2.0-or-later",
+    "backcolor": "#F4F6FA",
+    "description": "Default typing · Colemak · home-row modifiers",
+    "notes": "Colemak with home-row modifiers. A/R/S/T and N/E/I/O hold GUI/Alt/Ctrl/Shift and Shift/Ctrl/Alt/GUI; bottom fingers are plain taps. Thumb taps: Backspace, Enter, Tab, Space; holds: Numbers, Function, Navigation, Symbols. Tap both outer thumbs together to toggle Mouse; repeat the chord to return to Base.",
+    "preview": {
+      "title": "SWEEQ / COLEMAK + SELENIUM",
+      "subtitle": "COLEMAK · 34 KEYS · SIX LAYERS · HOME-ROW MODS",
+      "host_layout": "colemak",
+      "alpha_layout": "colemak",
+      "source": {
+        "url": "https://github.com/ChuseCubr/mini-ryoku",
+        "branch": "combos",
+        "commit": "7a710dde8718acfabfd5125f6926116f3b5d229d",
+        "selenium": {
+          "url": "https://github.com/OneDeadKey/zmk-config-aekeynox",
+          "commit": "3cadeede766f31bc1e34d7c9d8ee918073cf8478",
+          "file": "include/aekeynox/selenium.keymap",
+          "aliases": "include/aekeynox/aliases/qwerty.h",
+          "layers": [
+            "fn_media_layer",
+            "symbols_layer",
+            "num_row_layer"
+          ],
+          "adaptation": "Colemak Base; Num/Fun/Nav/Sym thumbs; consistent home-row modifiers; aligned Numbers/Symbols; plain repeatable volume/brightness keys"
+        }
+      },
+      "timing": {
+        "tapping_term_ms": 150,
+        "quick_tap_ms": 100,
+        "permissive_hold": true,
+        "combo_term_ms": 25,
+        "combo_only_from_layer": 0
+      },
+      "hrm_guards": {
+        "opposite_hand_trigger": true,
+        "require_prior_idle_ms": 125,
+        "hold_trigger_on_release": true
+      }
+    },
+    "combos": [
+      {
+        "keys": [
+          "W",
+          "F"
+        ],
+        "action": "Esc",
+        "layers": [
+          "BASE"
+        ],
+        "tap_only": true
+      },
+      {
+        "keys": [
+          "F",
+          "P"
+        ],
+        "action": "!",
+        "layers": [
+          "BASE"
+        ],
+        "tap_only": true
+      },
+      {
+        "keys": [
+          "W",
+          "F",
+          "P"
+        ],
+        "action": "Caps Lock",
+        "layers": [
+          "BASE"
+        ],
+        "tap_only": true
+      },
+      {
+        "keys": [
+          "Bksp",
+          "Space"
+        ],
+        "action": "Toggle Mouse",
+        "layers": [
+          "BASE",
+          "MOUSE"
+        ],
+        "tap_only": false,
+        "type": "layer_toggle",
+        "layer": "MOUSE",
+        "thumb_chord": true,
+        "key_positions": [
+          30,
+          33
+        ],
+        "timeout_ms": 100
+      }
+    ]
+  },
+  [
+    {
+      "x": 2,
+      "y": 0,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_F"
+    },
+    "F"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_U"
+    },
+    "U"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_P"
+    },
+    "P"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_L"
+    },
+    "L"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_W"
+    },
+    "W"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_Y"
+    },
+    "Y"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_G"
+    },
+    "G"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_J"
+    },
+    "J"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_Q"
+    },
+    "Q"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_QUOT"
+    },
+    "'\nShift: \""
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LCTL_T(KC_S)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "S\nhold Ctrl"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LCTL_T(KC_E)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "E\nhold Ctrl"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LSFT_T(KC_T)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "T\nhold Shift"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LSFT_T(KC_N)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "N\nhold Shift"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LALT_T(KC_R)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "R\nhold Alt"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LALT_T(KC_I)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "I\nhold Alt"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_D"
+    },
+    "D"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_H"
+    },
+    "H"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LGUI_T(KC_A)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "A\nhold GUI"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LGUI_T(KC_O)",
+      "tap_hold": {
+        "tapping_term_ms": 200,
+        "quick_tap_ms": 100,
+        "permissive_hold": true
+      }
+    },
+    "O\nhold GUI"
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_C"
+    },
+    "C"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_COMM"
+    },
+    ", / <"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_V"
+    },
+    "V"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_M"
+    },
+    "M"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_X"
+    },
+    "X"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_DOT"
+    },
+    ". / >"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_B"
+    },
+    "B"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_K"
+    },
+    "K"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_Z"
+    },
+    "Z"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#FFFFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_SLSH"
+    },
+    "/ / ?"
+  ],
+  [
+    {
+      "x": 3.5,
+      "y": -0.18,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LT(_NUM, KC_BSPC)",
+      "tap_hold": {
+        "tapping_term_ms": 150,
+        "quick_tap_ms": 0,
+        "permissive_hold": true
+      }
+    },
+    "Bksp\nhold Num"
+  ],
+  [
+    {
+      "x": 7.5,
+      "y": -1,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LT(_SYM, KC_SPC)",
+      "tap_hold": {
+        "tapping_term_ms": 150,
+        "quick_tap_ms": 0,
+        "permissive_hold": true
+      }
+    },
+    "Space\nhold Sym"
+  ],
+  [
+    {
+      "x": 4.5,
+      "y": -0.75,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LT(_FUN, KC_ENT)",
+      "tap_hold": {
+        "tapping_term_ms": 150,
+        "quick_tap_ms": 0,
+        "permissive_hold": true
+      }
+    },
+    "Enter\nhold Fun"
+  ],
+  [
+    {
+      "x": 6.5,
+      "y": -1,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "qmk": "LT(_NAV, KC_TAB)",
+      "tap_hold": {
+        "tapping_term_ms": 150,
+        "quick_tap_ms": 0,
+        "permissive_hold": true
+      }
+    },
+    "Tab\nhold Nav"
+  ]
+]

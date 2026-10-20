@@ -1,0 +1,13 @@
+description: Local Sweeq travel-sleep chord wrapper around a matrix scanner
+compatible: "zmk,kscan-sweep-power"
+include: kscan.yaml
+properties:
+  kscan:
+    type: phandle
+    required: true
+child-binding:
+  description: Existing matrix input reused for the travel wake trigger
+  properties:
+    gpios:
+      type: phandle-array
+      required: true

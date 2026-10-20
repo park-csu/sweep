@@ -1,0 +1,18 @@
+// The standalone hardware-test image uses only the ordinary matrix scanner.
+/ {
+    chosen {
+        zmk,kscan = &kscan0;
+    };
+    travel_wake_sources {
+        status = "disabled";
+    };
+};
+&sweep_layout {
+    kscan = <&kscan0>;
+};
+&travel_scan {
+    status = "disabled";
+};
+&travel_waker {
+    status = "disabled";
+};

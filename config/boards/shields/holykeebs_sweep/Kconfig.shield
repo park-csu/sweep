@@ -1,0 +1,5 @@
+config SHIELD_HOLYKEEBS_SWEEP_LEFT
+    def_bool $(shields_list_contains,holykeebs_sweep_left)
+
+config SHIELD_HOLYKEEBS_SWEEP_RIGHT
+    def_bool $(shields_list_contains,holykeebs_sweep_right)

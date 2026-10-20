@@ -1,0 +1,468 @@
+[
+  {
+    "name": "Selenium adapted · Function",
+    "author": "OneDeadKey contributors",
+    "copyright": "Copyright (c) 2024 The ZMK Contributors",
+    "license": "MIT",
+    "backcolor": "#F4F6FA",
+    "description": "Hold left inner Enter · Selenium Fn/Media",
+    "source": {
+      "url": "https://github.com/OneDeadKey/zmk-config-aekeynox",
+      "commit": "3cadeede766f31bc1e34d7c9d8ee918073cf8478",
+      "file": "include/aekeynox/selenium.keymap",
+      "aliases": "include/aekeynox/aliases/qwerty.h",
+      "layer": "fn_media_layer"
+    },
+    "notes": "Selenium F-key grid with home-row modifiers. Mute/Ctrl and Lock/Alt occupy E/I; Volume down and Brightness down occupy comma/dot beneath the matching up controls. Bottom keys are plain taps. Tab and Space are on the free right thumbs.",
+    "overrides": {
+      "quote": "Delete",
+      "D": "Scroll Lock",
+      "B": "Pause",
+      "modifiers": "Home row: GUI/Alt/Ctrl/Shift on A/R/S/T; Shift/Ctrl/Alt/GUI on N/E/I/O",
+      "thumbs": "Delete / inactive Function activator on the left; Tab / Space on the right",
+      "media": "Mute/Ctrl on E; Lock/Alt on I; plain Volume down on comma; plain Brightness down on dot"
+    }
+  },
+  [
+    {
+      "x": 2,
+      "y": 0,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F3"
+    },
+    "F3"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp C_VOL_UP"
+    },
+    "Vol +"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F4"
+    },
+    "F4"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp C_NEXT"
+    },
+    "Next"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F2"
+    },
+    "F2"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp C_BRI_UP"
+    },
+    "Bri +"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&none"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&bt BT_SEL 2"
+    },
+    "BT2"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F1"
+    },
+    "F1"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp DEL"
+    },
+    "Del"
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LCTRL F7"
+    },
+    "F7\nhold Ctrl"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LCTRL C_MUTE"
+    },
+    "Mute\nhold Ctrl"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LSHIFT F8"
+    },
+    "F8\nhold Shift"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LSHIFT C_PP"
+    },
+    "Play\nhold Shift"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LALT F6"
+    },
+    "F6\nhold Alt"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LALT C_AL_LOCK"
+    },
+    "Lock\nhold Alt"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp SLCK"
+    },
+    "ScrLk"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&bt_sel1_clr"
+    },
+    "BT1\nShift: clear"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LGUI F5"
+    },
+    "F5\nhold GUI"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 1,
+      "w": 1,
+      "h": 1,
+      "zmk": "&mt LGUI PSCRN"
+    },
+    "PrtSc\nhold GUI"
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F11"
+    },
+    "F11"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp C_VOL_DN"
+    },
+    "Vol −"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F12"
+    },
+    "F12"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp C_PREV"
+    },
+    "Prev"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F10"
+    },
+    "F10"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp C_BRI_DN"
+    },
+    "Bri −"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp PAUSE"
+    },
+    "Pause"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#D8ECF9",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&bt BT_SEL 0"
+    },
+    "BT0"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#E7DFFF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp F9"
+    },
+    "F9"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp INS"
+    },
+    "Ins"
+  ],
+  [
+    {
+      "x": 3.5,
+      "y": -0.18,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp DEL"
+    },
+    "Del"
+  ],
+  [
+    {
+      "x": 7.5,
+      "y": -1,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp SPACE"
+    },
+    "Space"
+  ],
+  [
+    {
+      "x": 4.5,
+      "y": -0.75,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&none"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 6.5,
+      "y": -1,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp TAB"
+    },
+    "Tab"
+  ]
+]

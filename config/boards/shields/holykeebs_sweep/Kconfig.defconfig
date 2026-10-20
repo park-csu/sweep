@@ -1,0 +1,16 @@
+if SHIELD_HOLYKEEBS_SWEEP_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "HK Sweep"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_HOLYKEEBS_SWEEP_LEFT || SHIELD_HOLYKEEBS_SWEEP_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

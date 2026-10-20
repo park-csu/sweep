@@ -1,0 +1,17 @@
+/.build/
+/firmware/
+__pycache__/
+*.py[cod]
+/.venv/
+/.west/
+/build/
+/zmk/
+/modules/
+/tools/
+/bootloader/
+/.memory/
+.env
+.env.*
+*.sqlite3*
+*.db
+.DS_Store

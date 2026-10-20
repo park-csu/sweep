@@ -1,0 +1,10 @@
+include:
+  - board: nice_nano_v2
+    shield: holykeebs_sweep_left
+    artifact-name: holykeebs-sweep-left
+  - board: nice_nano_v2
+    shield: holykeebs_sweep_right
+    artifact-name: holykeebs-sweep-right
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: settings-reset

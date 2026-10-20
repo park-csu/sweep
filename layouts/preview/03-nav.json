@@ -1,0 +1,462 @@
+[
+  {
+    "name": "Miryoku-inspired · Navigation",
+    "author": "ChuseCubr",
+    "copyright": "Copyright 2023 ChuseCubr",
+    "license": "GPL-2.0-or-later",
+    "backcolor": "#F4F6FA",
+    "description": "Hold right inner Tab · Home-row mods + plain arrows",
+    "notes": "Miryoku-inspired navigation: dedicated left home GUI/Alt/Ctrl/Shift and plain repeating H/N/E/I arrows. Bottom finger keys are inactive; no right-side modifiers. PrtSc is on O. Thumbs are Backspace, Enter, inactive Navigation activator, Space.",
+    "reference": {
+      "author": "Manna Harbour",
+      "manual": "https://github.com/manna-harbour/miryoku/blob/master/docs/reference/readme.org",
+      "repository": "https://github.com/manna-harbour/miryoku_zmk",
+      "revision": "559aa4beae75cb3206ab411b7da2adb9665c6896",
+      "binding": "MIRYOKU_ALTERNATIVES_NAV_VI",
+      "principle": "Dedicated modifiers on one home row; plain repeatable navigation keys on the other",
+      "file": "miryoku/miryoku_babel/miryoku_layer_alternatives.h"
+    }
+  },
+  [
+    {
+      "x": 2,
+      "y": 0,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_PGUP"
+    },
+    "PgUp"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_PGDN"
+    },
+    "PgDn"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_END"
+    },
+    "End"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_HOME"
+    },
+    "Home"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_DEL"
+    },
+    "Del"
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_LCTL"
+    },
+    "Ctrl"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_UP"
+    },
+    "↑"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_LSFT"
+    },
+    "Shift"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_DOWN"
+    },
+    "↓"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_LALT"
+    },
+    "Alt"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_RGHT"
+    },
+    "→"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_LEFT"
+    },
+    "←"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#DAE7FF",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_LGUI"
+    },
+    "GUI"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#FFE8B7",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_PSCR"
+    },
+    "PrtSc"
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ],
+  [
+    {
+      "x": 3.5,
+      "y": -0.18,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_BSPC"
+    },
+    "Bksp"
+  ],
+  [
+    {
+      "x": 7.5,
+      "y": -1,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_SPC"
+    },
+    "Space"
+  ],
+  [
+    {
+      "x": 4.5,
+      "y": -0.75,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_ENT"
+    },
+    "Enter"
+  ],
+  [
+    {
+      "x": 6.5,
+      "y": -1,
+      "c": "#EBEEF3",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "qmk": "KC_NO"
+    },
+    "—"
+  ]
+]
