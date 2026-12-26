@@ -72,7 +72,7 @@ class KleExportTests(unittest.TestCase):
             for path in source.glob("[0-9][0-9]-*.json"):
                 shutil.copy(path, output / path.name)
             layers = preview_keymap.export(output)
-            self.assertEqual(len(layers), 6)
+            self.assertEqual(len(layers), 5)
             self.assertTrue((output / "all-layers.json").is_file())
             self.assertTrue((output / "layout-map.json").is_file())
             self.assertTrue((output / "all-layers.svg").is_file())

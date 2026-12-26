@@ -5,28 +5,41 @@
     "copyright": "Copyright 2023 ChuseCubr",
     "license": "GPL-2.0-or-later",
     "backcolor": "#F4F6FA",
-    "description": "Default typing · Colemak · home-row modifiers",
-    "notes": "Colemak with home-row modifiers. A/R/S/T and N/E/I/O hold GUI/Alt/Ctrl/Shift and Shift/Ctrl/Alt/GUI; bottom fingers are plain taps. Thumb taps: Backspace, Enter, Tab, Space; holds: Numbers, Function, Navigation, Symbols. Tap both outer thumbs together to toggle Mouse; repeat the chord to return to Base.",
+    "description": "Default typing · Colemak · Callum one-shot mods (no HRM)",
+    "notes": "Pure Colemak letters with zero home-row modifiers. Left thumbs: Backspace/Nav, Enter/Num. Right thumbs: Space/Sym, One-Shot Shift. Hold Nav + Sym together for Function (tri-layer). Press both inner thumbs (Enter + Space) on Base for Shift+Space language switching. Typing combos: W+F Esc, F+P !, W+F+P Caps Lock, U+Y Caps Word.",
     "preview": {
-      "title": "SWEEQ / COLEMAK + SELENIUM",
-      "subtitle": "COLEMAK · 34 KEYS · SIX LAYERS · HOME-ROW MODS",
+      "title": "SWEEQ / COLEMAK + CALLUM",
+      "subtitle": "COLEMAK · 34 KEYS · FIVE LAYERS · ONE-SHOT MODS · CAPS WORD",
       "host_layout": "colemak",
       "alpha_layout": "colemak",
+      "sticky_release_ms": 1000,
+      "conditional_layers": [
+        {
+          "name": "tri_fun",
+          "if_layers": [
+            "NAV",
+            "SYM"
+          ],
+          "then_layer": "FUN"
+        }
+      ],
       "source": {
         "url": "https://github.com/ChuseCubr/mini-ryoku",
         "branch": "combos",
         "commit": "7a710dde8718acfabfd5125f6926116f3b5d229d",
+        "callum": {
+          "url": "https://github.com/callum-oakley/qmk_firmware/tree/master/users/callum",
+          "adaptation": "One-shot Shift on thumb and one-shot modifiers on Nav/Num layers; zero Base HRM"
+        },
         "selenium": {
           "url": "https://github.com/OneDeadKey/zmk-config-aekeynox",
           "commit": "3cadeede766f31bc1e34d7c9d8ee918073cf8478",
           "file": "include/aekeynox/selenium.keymap",
           "aliases": "include/aekeynox/aliases/qwerty.h",
           "layers": [
-            "fn_media_layer",
-            "symbols_layer",
-            "num_row_layer"
+            "fn_media_layer"
           ],
-          "adaptation": "Colemak Base; Num/Fun/Nav/Sym thumbs; consistent home-row modifiers; aligned Numbers/Symbols; plain repeatable volume/brightness keys"
+          "adaptation": "Function/Media grid retained without home-row mod-taps"
         }
       },
       "timing": {
@@ -35,11 +48,6 @@
         "permissive_hold": true,
         "combo_term_ms": 25,
         "combo_only_from_layer": 0
-      },
-      "hrm_guards": {
-        "opposite_hand_trigger": true,
-        "require_prior_idle_ms": 125,
-        "hold_trigger_on_release": true
       }
     },
     "combos": [
@@ -79,21 +87,31 @@
       },
       {
         "keys": [
-          "Bksp",
+          "U",
+          "Y"
+        ],
+        "action": "Caps Word",
+        "layers": [
+          "BASE"
+        ],
+        "tap_only": false
+      },
+      {
+        "keys": [
+          "Enter",
           "Space"
         ],
-        "action": "Toggle Mouse",
+        "action": "Shift+Space",
         "layers": [
-          "BASE",
-          "MOUSE"
+          "BASE"
         ],
         "tap_only": false,
-        "type": "layer_toggle",
-        "layer": "MOUSE",
+        "type": "key_tap",
+        "keycode": "LS(SPACE)",
         "thumb_chord": true,
         "key_positions": [
-          30,
-          33
+          31,
+          32
         ],
         "timeout_ms": 100
       }
@@ -108,7 +126,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_F"
+      "zmk": "&kp F"
     },
     "F"
   ],
@@ -121,7 +139,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_U"
+      "zmk": "&kp U"
     },
     "U"
   ],
@@ -134,7 +152,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_P"
+      "zmk": "&kp P"
     },
     "P"
   ],
@@ -147,7 +165,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_L"
+      "zmk": "&kp L"
     },
     "L"
   ],
@@ -160,7 +178,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_W"
+      "zmk": "&kp W"
     },
     "W"
   ],
@@ -173,7 +191,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_Y"
+      "zmk": "&kp Y"
     },
     "Y"
   ],
@@ -186,7 +204,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_G"
+      "zmk": "&kp G"
     },
     "G"
   ],
@@ -199,7 +217,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_J"
+      "zmk": "&kp J"
     },
     "J"
   ],
@@ -212,7 +230,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_Q"
+      "zmk": "&kp Q"
     },
     "Q"
   ],
@@ -225,7 +243,7 @@
       "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "KC_QUOT"
+      "zmk": "&kp SQT"
     },
     "'\nShift: \""
   ],
@@ -233,109 +251,79 @@
     {
       "x": 2,
       "y": -0.93,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LCTL_T(KC_S)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp S"
     },
-    "S\nhold Ctrl"
+    "S"
   ],
   [
     {
       "x": 9,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LCTL_T(KC_E)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp E"
     },
-    "E\nhold Ctrl"
+    "E"
   ],
   [
     {
       "x": 3,
       "y": -0.72,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LSFT_T(KC_T)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp T"
     },
-    "T\nhold Shift"
+    "T"
   ],
   [
     {
       "x": 8,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LSFT_T(KC_N)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp N"
     },
-    "N\nhold Shift"
+    "N"
   ],
   [
     {
       "x": 1,
       "y": -0.97,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LALT_T(KC_R)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp R"
     },
-    "R\nhold Alt"
+    "R"
   ],
   [
     {
       "x": 10,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LALT_T(KC_I)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp I"
     },
-    "I\nhold Alt"
+    "I"
   ],
   [
     {
@@ -346,7 +334,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_D"
+      "zmk": "&kp D"
     },
     "D"
   ],
@@ -359,7 +347,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_H"
+      "zmk": "&kp H"
     },
     "H"
   ],
@@ -367,37 +355,27 @@
     {
       "x": 0,
       "y": -0.49,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LGUI_T(KC_A)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp A"
     },
-    "A\nhold GUI"
+    "A"
   ],
   [
     {
       "x": 11,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#FFFFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "LGUI_T(KC_O)",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": true
-      }
+      "zmk": "&kp O"
     },
-    "O\nhold GUI"
+    "O"
   ],
   [
     {
@@ -408,7 +386,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_C"
+      "zmk": "&kp C"
     },
     "C"
   ],
@@ -421,7 +399,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_COMM"
+      "zmk": "&kp COMMA"
     },
     ", / <"
   ],
@@ -434,7 +412,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_V"
+      "zmk": "&kp V"
     },
     "V"
   ],
@@ -447,7 +425,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_M"
+      "zmk": "&kp M"
     },
     "M"
   ],
@@ -460,7 +438,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_X"
+      "zmk": "&kp X"
     },
     "X"
   ],
@@ -473,7 +451,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_DOT"
+      "zmk": "&kp DOT"
     },
     ". / >"
   ],
@@ -486,7 +464,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_B"
+      "zmk": "&kp B"
     },
     "B"
   ],
@@ -499,7 +477,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_K"
+      "zmk": "&kp K"
     },
     "K"
   ],
@@ -512,7 +490,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_Z"
+      "zmk": "&kp Z"
     },
     "Z"
   ],
@@ -525,7 +503,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_SLSH"
+      "zmk": "&kp FSLH"
     },
     "/ / ?"
   ],
@@ -538,32 +516,27 @@
       "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "LT(_NUM, KC_BSPC)",
+      "zmk": "&lt L_NAV BSPC",
       "tap_hold": {
         "tapping_term_ms": 150,
         "quick_tap_ms": 0,
         "permissive_hold": true
       }
     },
-    "Bksp\nhold Num"
+    "Bksp\nhold Nav"
   ],
   [
     {
       "x": 7.5,
       "y": -1,
-      "c": "#CDEDE5",
+      "c": "#DAE7FF",
       "t": "#25354B",
       "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "LT(_SYM, KC_SPC)",
-      "tap_hold": {
-        "tapping_term_ms": 150,
-        "quick_tap_ms": 0,
-        "permissive_hold": true
-      }
+      "zmk": "&sk LSHIFT"
     },
-    "Space\nhold Sym"
+    "Shift\none-shot"
   ],
   [
     {
@@ -574,14 +547,14 @@
       "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "LT(_FUN, KC_ENT)",
+      "zmk": "&lt L_NUM ENTER",
       "tap_hold": {
         "tapping_term_ms": 150,
         "quick_tap_ms": 0,
         "permissive_hold": true
       }
     },
-    "Enter\nhold Fun"
+    "Enter\nhold Num"
   ],
   [
     {
@@ -592,13 +565,13 @@
       "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "LT(_NAV, KC_TAB)",
+      "zmk": "&lt L_SYM SPACE",
       "tap_hold": {
         "tapping_term_ms": 150,
         "quick_tap_ms": 0,
         "permissive_hold": true
       }
     },
-    "Tab\nhold Nav"
+    "Space\nhold Sym"
   ]
 ]

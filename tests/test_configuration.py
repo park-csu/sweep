@@ -25,7 +25,7 @@ EXPECTED_RC = [
     for key in QMK["layouts"]["LAYOUT_split_3x5_2"]["layout"]
 ]
 EXPECTED_MAP = [(r << 8) + c for r, c in EXPECTED_RC]
-LAYERS = "BASE FUN SYM NAV NUM MOUSE".split()
+LAYERS = "BASE FUN SYM NAV NUM".split()
 RAW_ALPHAS = "qwertyuio'asdfghjkl;zxcvbnm,./"
 HID_CODES = {c: 0x70004 + ord(c) - ord("a") for c in "abcdefghijklmnopqrstuvwxyz"}
 HID_CODES.update({"'": 0x70034, ";": 0x70033, ",": 0x70036, ".": 0x70037, "/": 0x70038})
@@ -93,13 +93,22 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(keymap, compile_preview.generate(source=ROOT / "layouts/preview"))
         self.assertIn("QWERTY-position keycodes:", keymap)
         self.assertEqual(RAW_ALPHAS, "qwertyuio'asdfghjkl;zxcvbnm,./")
-        self.assertEqual(LAYERS, ["BASE", "FUN", "SYM", "NAV", "NUM", "MOUSE"])
+        self.assertEqual(LAYERS, ["BASE", "FUN", "SYM", "NAV", "NUM"])
         self.assertEqual(keymap.count("typing_combo_"), 3)
-        self.assertIn("mouse_toggle_combo {", keymap)
-        self.assertIn("key-positions = <30 33>;", keymap)
-        self.assertIn("layers = <L_BASE L_MOUSE>;", keymap)
-        self.assertIn("bindings = <&tog L_MOUSE>;", keymap)
-        self.assertNotIn("mouse_toggle_tap", keymap)
+        self.assertIn("caps_word_combo_3 {", keymap)
+        self.assertIn("key-positions = <7 8>;", keymap)
+        self.assertIn("bindings = <&caps_word>;", keymap)
+        self.assertIn("conditional_layers {", keymap)
+        self.assertIn("if-layers = <L_NAV L_SYM>;", keymap)
+        self.assertIn("then-layer = <L_FUN>;", keymap)
+        self.assertNotIn("mouse_toggle_combo", keymap)
+        self.assertNotIn("L_MOUSE", keymap)
+        language_combo = node_body(keymap, "language_switch_combo")
+        self.assertEqual(numbers(property_text(language_combo, "key-positions")), [31, 32])
+        self.assertIn("layers = <L_BASE>;", language_combo)
+        self.assertIn("bindings = <&language_switch>;", language_combo)
+        self.assertIn("bindings = <&macro_tap>, <&kp LS(SPACE)>;",
+                      node_body(keymap, "language_switch"))
 
     def test_battery_reporting_and_central_proxy(self):
         common = (ROOT / "config/holykeebs_sweep.conf").read_text().splitlines()
@@ -112,6 +121,10 @@ class SourceTests(unittest.TestCase):
                         "CONFIG_ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY=y"):
             self.assertIn(setting, left)
             self.assertNotIn(setting, common)
+
+    def test_ble_uses_1m_phy(self):
+        common = (ROOT / "config/holykeebs_sweep.conf").read_text().splitlines()
+        self.assertIn("CONFIG_BT_CTLR_PHY_2M=n", common)
 
     def test_right_usb_test_is_opt_in(self):
         normal = (ROOT / "config/holykeebs_sweep.conf").read_text()
@@ -169,6 +182,17 @@ COMPILED_SIDES = ("left", "right") if os.environ.get("SWEEP_BUILD_DIR") else ("l
 
 @unittest.skipUnless(BUILD_ROOT, "Set SWEEP_BUILD_DIR or SWEEP_LEFT_BUILD_DIR")
 class CompiledTests(unittest.TestCase):
+    def test_ble_uses_1m_phy(self):
+        for side in COMPILED_SIDES:
+            with self.subTest(side=side):
+                config = (build_path(side) / "zephyr/.config").read_text().splitlines()
+                self.assertEqual(
+                    [line for line in config if line in (
+                        "CONFIG_BT_CTLR_PHY_2M=y", "# CONFIG_BT_CTLR_PHY_2M is not set")],
+                    ["# CONFIG_BT_CTLR_PHY_2M is not set"],
+                )
+                self.assertNotIn("CONFIG_BT_CTLR_PHY_CODED=y", config)
+
     def test_battery_sensor_and_ble_reporting(self):
         for side in COMPILED_SIDES:
             with self.subTest(side=side):
@@ -287,6 +311,22 @@ class CompiledTests(unittest.TestCase):
                 self.assertEqual(numbers(property_text(mouse_combo, "layers")), [0, 5])
                 self.assertEqual(numbers(property_text(mouse_combo, "timeout-ms")), [100])
                 self.assertIn("slow-release;", mouse_combo)
+                language_combo = node_body(dts, "language_switch_combo")
+                self.assertEqual(export_kle.bindings(language_combo),
+                                 [{"behavior": "language_switch", "params": []}])
+                self.assertEqual(numbers(property_text(language_combo, "key-positions")), [31, 32])
+                self.assertEqual(numbers(property_text(language_combo, "layers")), [0])
+                self.assertEqual(numbers(property_text(language_combo, "timeout-ms")), [100])
+                self.assertIn("slow-release;", language_combo)
+                language_macro = node_body(dts, "language_switch")
+                self.assertIn('compatible = "zmk,behavior-macro";', language_macro)
+                self.assertEqual(numbers(property_text(language_macro, "tap-ms")), [20])
+                self.assertEqual(numbers(property_text(language_macro, "wait-ms")), [0])
+                self.assertEqual(export_kle.bindings(language_macro), [
+                    {"behavior": "macro_tap", "params": []},
+                    {"behavior": "kp", "params": [0x207002C]},
+                ])
+                self.assertNotIn("macro_pause_for_release", language_macro)
                 for i, positions in enumerate(([1, 2], [2, 3], [1, 2, 3])):
                     body = node_body(dts, f"typing_combo_{i}")
                     self.assertEqual(numbers(property_text(body, "layers")), [0])

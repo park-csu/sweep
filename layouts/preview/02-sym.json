@@ -1,19 +1,11 @@
 [
   {
-    "name": "Numbers-aligned · Symbols",
-    "author": "OneDeadKey contributors",
-    "copyright": "Copyright (c) 2024 The ZMK Contributors",
-    "license": "MIT",
+    "name": "Grouped · Symbols",
+    "author": "Custom",
+    "license": "GPL-2.0-or-later",
     "backcolor": "#F4F6FA",
-    "description": "Hold right outer Space · Shifted NumRow and aligned punctuation",
-    "source": {
-      "url": "https://github.com/OneDeadKey/zmk-config-aekeynox",
-      "commit": "3cadeede766f31bc1e34d7c9d8ee918073cf8478",
-      "file": "include/aekeynox/selenium.keymap",
-      "aliases": "include/aekeynox/aliases/qwerty.h",
-      "layer": "symbols_layer"
-    },
-    "notes": "All 30 symbols use Numbers-aligned positions. Home-row symbols use tap-preferred modifier holds at A/R/S/T and N/E/I/O; bottom punctuation is plain, including tilde on Z. Left thumbs provide Backspace and Space; release Symbols for Enter."
+    "description": "Hold right inner Space · Vertical shift pairs + stacked brackets",
+    "notes": "All 30 non-comma/dot US symbols with zero mod-taps. Top row starts with !@#$%^&* in standard order. Left home/bottom rows form five vertical unshifted/shifted pairs (`/~, -/_, =/+, \\/|, '/\"). Rightmost two columns stack brackets vertically: {} top, () home, [] bottom, with <> beside []. Left outer thumb is transparent to trigger Function tri-layer with Nav."
   },
   [
     {
@@ -24,240 +16,74 @@
       "a": 7,
       "w": 1,
       "h": 1,
+      "zmk": "&kp HASH"
+    },
+    "#"
+  ],
+  [
+    {
+      "x": 9,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp STAR"
+    },
+    "*"
+  ],
+  [
+    {
+      "x": 3,
+      "y": -0.72,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp DLLR"
+    },
+    "$"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp AMPS"
+    },
+    "&"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp AT"
+    },
+    "@"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
       "zmk": "&kp LBRC"
     },
     "{"
-  ],
-  [
-    {
-      "x": 9,
-      "y": -1,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp LBKT"
-    },
-    "["
-  ],
-  [
-    {
-      "x": 3,
-      "y": -0.72,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp RBRC"
-    },
-    "}"
-  ],
-  [
-    {
-      "x": 8,
-      "y": -1,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp SEMI"
-    },
-    ";"
-  ],
-  [
-    {
-      "x": 1,
-      "y": -0.97,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp EQUAL"
-    },
-    "="
-  ],
-  [
-    {
-      "x": 10,
-      "y": -1,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp RBKT"
-    },
-    "]"
-  ],
-  [
-    {
-      "x": 4,
-      "y": -0.89,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp GRAVE"
-    },
-    "`"
-  ],
-  [
-    {
-      "x": 7,
-      "y": -1,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp BSLH"
-    },
-    "\\"
-  ],
-  [
-    {
-      "x": 0,
-      "y": -0.49,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp MINUS"
-    },
-    "-"
-  ],
-  [
-    {
-      "x": 11,
-      "y": -1,
-      "c": "#F9DCE8",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp SQT"
-    },
-    "'"
-  ],
-  [
-    {
-      "x": 2,
-      "y": -0.93,
-      "c": "#DAE7FF",
-      "t": "#25354B",
-      "a": 1,
-      "w": 1,
-      "h": 1,
-      "zmk": "&mt LCTRL HASH",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
-    },
-    "#\nhold Ctrl"
-  ],
-  [
-    {
-      "x": 9,
-      "y": -1,
-      "c": "#DAE7FF",
-      "t": "#25354B",
-      "a": 1,
-      "w": 1,
-      "h": 1,
-      "zmk": "&mt LCTRL STAR",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
-    },
-    "*\nhold Ctrl"
-  ],
-  [
-    {
-      "x": 3,
-      "y": -0.72,
-      "c": "#DAE7FF",
-      "t": "#25354B",
-      "a": 1,
-      "w": 1,
-      "h": 1,
-      "zmk": "&mt LSHIFT DLLR",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
-    },
-    "$\nhold Shift"
-  ],
-  [
-    {
-      "x": 8,
-      "y": -1,
-      "c": "#DAE7FF",
-      "t": "#25354B",
-      "a": 1,
-      "w": 1,
-      "h": 1,
-      "zmk": "&mt LSHIFT AMPS",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
-    },
-    "&\nhold Shift"
-  ],
-  [
-    {
-      "x": 1,
-      "y": -0.97,
-      "c": "#DAE7FF",
-      "t": "#25354B",
-      "a": 1,
-      "w": 1,
-      "h": 1,
-      "zmk": "&mt LALT AT",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
-    },
-    "@\nhold Alt"
-  ],
-  [
-    {
-      "x": 10,
-      "y": -1,
-      "c": "#DAE7FF",
-      "t": "#25354B",
-      "a": 1,
-      "w": 1,
-      "h": 1,
-      "zmk": "&mt LALT LPAR",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
-    },
-    "(\nhold Alt"
   ],
   [
     {
@@ -289,39 +115,27 @@
     {
       "x": 0,
       "y": -0.49,
-      "c": "#DAE7FF",
+      "c": "#F9DCE8",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LGUI EXCL",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
+      "zmk": "&kp EXCL"
     },
-    "!\nhold GUI"
+    "!"
   ],
   [
     {
       "x": 11,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#F9DCE8",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LGUI RPAR",
-      "tap_hold": {
-        "tapping_term_ms": 200,
-        "quick_tap_ms": 100,
-        "permissive_hold": false,
-        "hold_on_other_key_press": false
-      }
+      "zmk": "&kp RBRC"
     },
-    ")\nhold GUI"
+    "}"
   ],
   [
     {
@@ -332,9 +146,9 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp UNDER"
+      "zmk": "&kp EQUAL"
     },
-    "_"
+    "="
   ],
   [
     {
@@ -345,9 +159,9 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp LT"
+      "zmk": "&kp SEMI"
     },
-    "<"
+    ";"
   ],
   [
     {
@@ -358,9 +172,9 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp PLUS"
+      "zmk": "&kp BSLH"
     },
-    "+"
+    "\\"
   ],
   [
     {
@@ -384,13 +198,91 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp DQT"
+      "zmk": "&kp MINUS"
     },
-    "\""
+    "-"
   ],
   [
     {
       "x": 10,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp LPAR"
+    },
+    "("
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp SQT"
+    },
+    "'"
+  ],
+  [
+    {
+      "x": 7,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp FSLH"
+    },
+    "/"
+  ],
+  [
+    {
+      "x": 0,
+      "y": -0.49,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp GRAVE"
+    },
+    "`"
+  ],
+  [
+    {
+      "x": 11,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp RPAR"
+    },
+    ")"
+  ],
+  [
+    {
+      "x": 2,
+      "y": -0.93,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp PLUS"
+    },
+    "+"
+  ],
+  [
+    {
+      "x": 9,
       "y": -1,
       "c": "#F9DCE8",
       "t": "#25354B",
@@ -403,8 +295,8 @@
   ],
   [
     {
-      "x": 4,
-      "y": -0.89,
+      "x": 3,
+      "y": -0.72,
       "c": "#F9DCE8",
       "t": "#25354B",
       "a": 7,
@@ -413,6 +305,58 @@
       "zmk": "&kp PIPE"
     },
     "|"
+  ],
+  [
+    {
+      "x": 8,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp LT"
+    },
+    "<"
+  ],
+  [
+    {
+      "x": 1,
+      "y": -0.97,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp UNDER"
+    },
+    "_"
+  ],
+  [
+    {
+      "x": 10,
+      "y": -1,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp LBKT"
+    },
+    "["
+  ],
+  [
+    {
+      "x": 4,
+      "y": -0.89,
+      "c": "#F9DCE8",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp DQT"
+    },
+    "\""
   ],
   [
     {
@@ -449,35 +393,35 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp FSLH"
+      "zmk": "&kp RBKT"
     },
-    "/"
+    "]"
   ],
   [
     {
       "x": 3.5,
       "y": -0.18,
-      "c": "#CDEDE5",
+      "c": "#DCE3F3",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "zmk": "&kp BACKSPACE"
+      "zmk": "&trans"
     },
-    "Bksp"
+    "▽\nNav→Fun"
   ],
   [
     {
       "x": 7.5,
       "y": -1,
-      "c": "#EBEEF3",
+      "c": "#DCE3F3",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "zmk": "&none"
+      "zmk": "&trans"
     },
-    "—"
+    "▽\nShift"
   ],
   [
     {
@@ -488,21 +432,21 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp SPACE"
+      "zmk": "&kp TAB"
     },
-    "Space"
+    "Tab"
   ],
   [
     {
       "x": 6.5,
       "y": -1,
-      "c": "#CDEDE5",
+      "c": "#EBEEF3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp TAB"
+      "zmk": "&none"
     },
-    "Tab"
+    "—"
   ]
 ]

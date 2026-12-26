@@ -1,21 +1,11 @@
 [
   {
-    "name": "Miryoku-inspired · Navigation",
-    "author": "ChuseCubr",
-    "copyright": "Copyright 2023 ChuseCubr",
+    "name": "Callum · Navigation",
+    "author": "Custom",
     "license": "GPL-2.0-or-later",
     "backcolor": "#F4F6FA",
-    "description": "Hold right inner Tab · Home-row mods + plain arrows",
-    "notes": "Miryoku-inspired navigation: dedicated left home GUI/Alt/Ctrl/Shift and plain repeating H/N/E/I arrows. Bottom finger keys are inactive; no right-side modifiers. PrtSc is on O. Thumbs are Backspace, Enter, inactive Navigation activator, Space.",
-    "reference": {
-      "author": "Manna Harbour",
-      "manual": "https://github.com/manna-harbour/miryoku/blob/master/docs/reference/readme.org",
-      "repository": "https://github.com/manna-harbour/miryoku_zmk",
-      "revision": "559aa4beae75cb3206ab411b7da2adb9665c6896",
-      "binding": "MIRYOKU_ALTERNATIVES_NAV_VI",
-      "principle": "Dedicated modifiers on one home row; plain repeatable navigation keys on the other",
-      "file": "miryoku/miryoku_babel/miryoku_layer_alternatives.h"
-    }
+    "description": "Hold left outer Bksp · One-shot mods, editing & right-hand arrows",
+    "notes": "Left outer thumb activates Navigation so right fingers operate arrows comfortably. Left home row provides Callum one-shot modifiers (GUI/Alt/Ctrl/Shift) usable both as holds with arrows and as sticky modifiers for Base shortcuts. Left top has Esc and Caps Word; left bottom has Undo/Cut/Copy/Paste/Redo. Right inner thumb is transparent to trigger Function tri-layer with Sym; right outer thumb is Tab."
   },
   [
     {
@@ -26,7 +16,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -39,7 +29,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_PGUP"
+      "zmk": "&kp PG_UP"
     },
     "PgUp"
   ],
@@ -52,7 +42,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -65,7 +55,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_PGDN"
+      "zmk": "&kp PG_DN"
     },
     "PgDn"
   ],
@@ -73,14 +63,14 @@
     {
       "x": 1,
       "y": -0.97,
-      "c": "#EBEEF3",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&caps_word"
     },
-    "—"
+    "CapsW"
   ],
   [
     {
@@ -91,7 +81,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_END"
+      "zmk": "&kp END"
     },
     "End"
   ],
@@ -104,7 +94,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -117,7 +107,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_HOME"
+      "zmk": "&kp HOME"
     },
     "Home"
   ],
@@ -125,14 +115,14 @@
     {
       "x": 0,
       "y": -0.49,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp ESC"
     },
-    "—"
+    "Esc"
   ],
   [
     {
@@ -143,7 +133,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_DEL"
+      "zmk": "&kp DEL"
     },
     "Del"
   ],
@@ -153,12 +143,12 @@
       "y": -0.93,
       "c": "#DAE7FF",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "KC_LCTL"
+      "zmk": "&sk LCTRL"
     },
-    "Ctrl"
+    "Ctrl\none-shot"
   ],
   [
     {
@@ -169,7 +159,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_UP"
+      "zmk": "&kp UP"
     },
     "↑"
   ],
@@ -179,12 +169,12 @@
       "y": -0.72,
       "c": "#DAE7FF",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "KC_LSFT"
+      "zmk": "&sk LSHIFT"
     },
-    "Shift"
+    "Shift\none-shot"
   ],
   [
     {
@@ -195,7 +185,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_DOWN"
+      "zmk": "&kp DOWN"
     },
     "↓"
   ],
@@ -205,12 +195,12 @@
       "y": -0.97,
       "c": "#DAE7FF",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "KC_LALT"
+      "zmk": "&sk LALT"
     },
-    "Alt"
+    "Alt\none-shot"
   ],
   [
     {
@@ -221,7 +211,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_RGHT"
+      "zmk": "&kp RIGHT"
     },
     "→"
   ],
@@ -234,7 +224,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -247,7 +237,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_LEFT"
+      "zmk": "&kp LEFT"
     },
     "←"
   ],
@@ -257,12 +247,12 @@
       "y": -0.49,
       "c": "#DAE7FF",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "KC_LGUI"
+      "zmk": "&sk LGUI"
     },
-    "GUI"
+    "GUI\none-shot"
   ],
   [
     {
@@ -273,7 +263,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_PSCR"
+      "zmk": "&kp PSCRN"
     },
     "PrtSc"
   ],
@@ -281,14 +271,14 @@
     {
       "x": 2,
       "y": -0.93,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp LC(C)"
     },
-    "—"
+    "Copy"
   ],
   [
     {
@@ -299,7 +289,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -307,14 +297,14 @@
     {
       "x": 3,
       "y": -0.72,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp LC(V)"
     },
-    "—"
+    "Paste"
   ],
   [
     {
@@ -325,7 +315,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -333,14 +323,14 @@
     {
       "x": 1,
       "y": -0.97,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp LC(X)"
     },
-    "—"
+    "Cut"
   ],
   [
     {
@@ -351,7 +341,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -359,14 +349,14 @@
     {
       "x": 4,
       "y": -0.89,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp LC(LS(Z))"
     },
-    "—"
+    "Redo"
   ],
   [
     {
@@ -377,7 +367,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&none"
     },
     "—"
   ],
@@ -385,40 +375,40 @@
     {
       "x": 0,
       "y": -0.49,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp LC(Z)"
     },
-    "—"
+    "Undo"
   ],
   [
     {
       "x": 11,
       "y": -1,
-      "c": "#EBEEF3",
+      "c": "#FFE8B7",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&kp INS"
     },
-    "—"
+    "Ins"
   ],
   [
     {
       "x": 3.5,
       "y": -0.18,
-      "c": "#CDEDE5",
+      "c": "#EBEEF3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_BSPC"
+      "zmk": "&none"
     },
-    "Bksp"
+    "—"
   ],
   [
     {
@@ -429,9 +419,9 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_SPC"
+      "zmk": "&kp TAB"
     },
-    "Space"
+    "Tab"
   ],
   [
     {
@@ -442,7 +432,7 @@
       "a": 7,
       "w": 1,
       "h": 1,
-      "qmk": "KC_ENT"
+      "zmk": "&kp ENTER"
     },
     "Enter"
   ],
@@ -450,13 +440,13 @@
     {
       "x": 6.5,
       "y": -1,
-      "c": "#EBEEF3",
+      "c": "#DCE3F3",
       "t": "#25354B",
-      "a": 7,
+      "a": 1,
       "w": 1,
       "h": 1,
-      "qmk": "KC_NO"
+      "zmk": "&trans"
     },
-    "—"
+    "▽\nSym→Fun"
   ]
 ]

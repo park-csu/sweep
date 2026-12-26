@@ -1,11 +1,11 @@
 [
   {
-    "name": "Selenium adapted · Function",
+    "name": "Tri-layer · Function",
     "author": "OneDeadKey contributors",
     "copyright": "Copyright (c) 2024 The ZMK Contributors",
     "license": "MIT",
     "backcolor": "#F4F6FA",
-    "description": "Hold left inner Enter · Selenium Fn/Media",
+    "description": "Hold Nav + Sym together · F1–F12, Media & Bluetooth",
     "source": {
       "url": "https://github.com/OneDeadKey/zmk-config-aekeynox",
       "commit": "3cadeede766f31bc1e34d7c9d8ee918073cf8478",
@@ -13,15 +13,7 @@
       "aliases": "include/aekeynox/aliases/qwerty.h",
       "layer": "fn_media_layer"
     },
-    "notes": "Selenium F-key grid with home-row modifiers. Mute/Ctrl and Lock/Alt occupy E/I; Volume down and Brightness down occupy comma/dot beneath the matching up controls. Bottom keys are plain taps. Tab and Space are on the free right thumbs.",
-    "overrides": {
-      "quote": "Delete",
-      "D": "Scroll Lock",
-      "B": "Pause",
-      "modifiers": "Home row: GUI/Alt/Ctrl/Shift on A/R/S/T; Shift/Ctrl/Alt/GUI on N/E/I/O",
-      "thumbs": "Delete / inactive Function activator on the left; Tab / Space on the right",
-      "media": "Mute/Ctrl on E; Lock/Alt on I; plain Volume down on comma; plain Brightness down on dot"
-    }
+    "notes": "Activated automatically when holding Nav (left outer) and Sym (right inner) together. Plain F1-F12 grid on left without home-row mod-taps; Bluetooth and Media on right. Caps Lock is on G. Use one-shot modifiers from Nav/Base before F-keys (e.g. Alt+F4)."
   },
   [
     {
@@ -105,20 +97,20 @@
     {
       "x": 4,
       "y": -0.89,
-      "c": "#EBEEF3",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&none"
+      "zmk": "&kp CAPS"
     },
-    "—"
+    "Caps"
   ],
   [
     {
       "x": 7,
       "y": -1,
-      "c": "#D8ECF9",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
@@ -157,85 +149,85 @@
     {
       "x": 2,
       "y": -0.93,
-      "c": "#DAE7FF",
+      "c": "#E7DFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LCTRL F7"
+      "zmk": "&kp F7"
     },
-    "F7\nhold Ctrl"
+    "F7"
   ],
   [
     {
       "x": 9,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#D8ECF9",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LCTRL C_MUTE"
+      "zmk": "&kp C_MUTE"
     },
-    "Mute\nhold Ctrl"
+    "Mute"
   ],
   [
     {
       "x": 3,
       "y": -0.72,
-      "c": "#DAE7FF",
+      "c": "#E7DFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LSHIFT F8"
+      "zmk": "&kp F8"
     },
-    "F8\nhold Shift"
+    "F8"
   ],
   [
     {
       "x": 8,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#D8ECF9",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LSHIFT C_PP"
+      "zmk": "&kp C_PP"
     },
-    "Play\nhold Shift"
+    "Play"
   ],
   [
     {
       "x": 1,
       "y": -0.97,
-      "c": "#DAE7FF",
+      "c": "#E7DFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LALT F6"
+      "zmk": "&kp F6"
     },
-    "F6\nhold Alt"
+    "F6"
   ],
   [
     {
       "x": 10,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#D8ECF9",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LALT C_AL_LOCK"
+      "zmk": "&kp C_AL_LOCK"
     },
-    "Lock\nhold Alt"
+    "Lock"
   ],
   [
     {
       "x": 4,
       "y": -0.89,
-      "c": "#FFE8B7",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
@@ -248,7 +240,7 @@
     {
       "x": 7,
       "y": -1,
-      "c": "#D8ECF9",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 1,
       "w": 1,
@@ -261,27 +253,27 @@
     {
       "x": 0,
       "y": -0.49,
-      "c": "#DAE7FF",
+      "c": "#E7DFFF",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LGUI F5"
+      "zmk": "&kp F5"
     },
-    "F5\nhold GUI"
+    "F5"
   ],
   [
     {
       "x": 11,
       "y": -1,
-      "c": "#DAE7FF",
+      "c": "#FFE8B7",
       "t": "#25354B",
-      "a": 1,
+      "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&mt LGUI PSCRN"
+      "zmk": "&kp PSCRN"
     },
-    "PrtSc\nhold GUI"
+    "PrtSc"
   ],
   [
     {
@@ -365,7 +357,7 @@
     {
       "x": 4,
       "y": -0.89,
-      "c": "#FFE8B7",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
@@ -378,7 +370,7 @@
     {
       "x": 7,
       "y": -1,
-      "c": "#D8ECF9",
+      "c": "#DCE3F3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
@@ -417,14 +409,14 @@
     {
       "x": 3.5,
       "y": -0.18,
-      "c": "#CDEDE5",
+      "c": "#EBEEF3",
       "t": "#25354B",
       "a": 7,
       "w": 1,
       "h": 1,
-      "zmk": "&kp DEL"
+      "zmk": "&none"
     },
-    "Del"
+    "—"
   ],
   [
     {
@@ -443,6 +435,19 @@
     {
       "x": 4.5,
       "y": -0.75,
+      "c": "#CDEDE5",
+      "t": "#25354B",
+      "a": 7,
+      "w": 1,
+      "h": 1,
+      "zmk": "&kp ENTER"
+    },
+    "Enter"
+  ],
+  [
+    {
+      "x": 6.5,
+      "y": -1,
       "c": "#EBEEF3",
       "t": "#25354B",
       "a": 7,
@@ -451,18 +456,5 @@
       "zmk": "&none"
     },
     "—"
-  ],
-  [
-    {
-      "x": 6.5,
-      "y": -1,
-      "c": "#CDEDE5",
-      "t": "#25354B",
-      "a": 7,
-      "w": 1,
-      "h": 1,
-      "zmk": "&kp TAB"
-    },
-    "Tab"
   ]
 ]

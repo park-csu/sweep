@@ -1,13 +1,13 @@
-# Holykeebs Sweeq — ZMK + Colemak/Selenium
+# Holykeebs Sweeq — ZMK + Colemak/Callum
 
 A 34-key wireless split configuration for the **diode-matrix Holykeebs Sweeq**,
 with a **nice!nano v2-pin-compatible nRF52840 controller on each half**.
 The left half is the USB/Bluetooth central; the right half connects over BLE.
 
-- Six JSON-defined layers: Base, Function, Symbols, Navigation, Numbers and Mouse.
+- Five JSON-defined layers: Base, Function (tri-layer), Symbols, Navigation and Numbers.
 - QWERTY-position firmware keycodes; the host applies standard Colemak once.
-- Home-row modifiers, with left-side modifier codes throughout.
-- Tap both outer thumbs to toggle a separate Miryoku-style Mouse layer.
+- Callum-style one-shot modifiers (no Base home-row modifiers) + Caps Word (`&caps_word`).
+- Press both inner thumbs (`Enter + Space`) to send `Shift+Space` for language switching.
 - Battery reporting and guarded travel sleep.
 - [Editable profiles and live layout overview](layouts/preview/README.md).
 
@@ -114,6 +114,15 @@ The script checks the ZMK revision before building.
 
 The right half is a peripheral, not a second host keyboard. USB on that half
 does not provide normal keyboard output to the host.
+
+### Bluetooth radio compatibility
+
+Both halves use the **1 Mbps BLE PHY** (`CONFIG_BT_CTLR_PHY_2M=n`) for reliable
+host interoperability. Some controllers repeatedly time out after switching to
+2 Mbps; disabling that PHY is a
+[documented ZMK workaround](https://github.com/zmkfirmware/zmk/blob/main/docs/docs/troubleshooting/connection-issues.mdx#additional-bluetooth-options).
+Flash the matching left/right images to apply the radio configuration; existing
+Bluetooth bonds are retained.
 
 ### Activate battery reporting
 
@@ -240,7 +249,7 @@ Host-visible Base:
  Q  W  F  P  G       J  L  U  Y  '
  A  R  S  T  D       H  N  E  I  O
  Z  X  C  V  B       K  M  ,  .  /
-      Bksp Enter      Tab Space
+      Bksp Enter      Space Shift(OS)
 ```
 
 The corresponding raw firmware rows are:
@@ -253,38 +262,42 @@ The corresponding raw firmware rows are:
 
 | Thumb | Tap | Hold |
 | --- | --- | --- |
-| Left outer | Backspace | Numbers |
-| Left inner | Enter | Function |
-| Right inner | Tab | Navigation |
-| Right outer | Space | Symbols |
+| Left outer | Backspace | Navigation |
+| Left inner | Enter | Numbers |
+| Right inner | Space | Symbols |
+| Right outer | One-shot Shift (`&sk LSHIFT`) | Shift |
 
-GUI/Alt/Ctrl/Shift are on A/R/S/T; Shift/Ctrl/Alt/GUI are on N/E/I/O.
-All modifiers use left-side codes. Numbers and Symbols share conventional
-unshifted/shifted punctuation pairs. Symbols has all 30 non-comma/dot symbols;
-comma and dot are on Base and Numbers.
+Hold **Navigation + Symbols** (left outer + right inner thumbs) together to
+activate **Function** via ZMK `conditional_layers`.
 
-Base home-row mods use balanced 200 ms timing, 100 ms quick-tap, a 125 ms
-prior-idle guard, and opposite-hand triggers evaluated on key release.
-Pause briefly after typing before starting a modifier chord. Function uses
-balanced 150 ms home-row mods; Numbers/Symbols use tap-preferred 200 ms home-row
-mods. Thumb layer-taps use balanced 150 ms with quick-tap disabled.
-The three Base-only typing combos
-are W+F Escape, F+P exclamation and W+F+P Caps Lock. Their 25 ms chords use a
-tap-only wrapper: release all keys within 150 ms; a long-held chord does nothing.
+**Language switch:** on Base, press the two **inner thumbs (Enter + Space)**
+within **100 ms** of each other. The chord sends one `Shift+Space` tap on press,
+without sending Enter/Space or activating their layers.
 
-Navigation uses dedicated left home-row modifiers and plain right home-row
-arrows; its entire bottom finger row and Q are inactive. Mouse is separate:
-press Backspace+Space together within 100 ms to toggle it from Base or Mouse.
-The toggle fires on press, without a release deadline. Mouse movement is on
-H/N/E/I, with scrolling directly below on K/M/comma/dot. Mouse thumbs, left
-to right, are **Left click, Middle click, Base, Right click**. Use the Base
-thumb to exit immediately. Mouse Q is inactive.
+Base has **no home-row modifiers**: all 30 finger keys are plain taps.
+One-shot modifiers (`&sk` GUI/Alt/Ctrl/Shift, 1000 ms release, `quick-release`,
+`ignore-modifiers`) live on the left home row of Navigation and Numbers, plus
+one-shot Shift on the right outer Base thumb.
 
-**Bluetooth management:** hold Enter for Function. J/H/K select profiles 2/1/0.
-Shift+H selects profile 1 and clears its bond. The default profile after a
+Base typing combos (25 ms):
+- `W + F` = Escape (tap-only)
+- `F + P` = `!` (tap-only)
+- `W + F + P` = Caps Lock (tap-only)
+- `U + Y` = **Caps Word** (`&caps_word`, also directly on Navigation `W`)
+
+Navigation puts one-shot modifiers on the left home row, `Undo/Cut/Copy/Paste/Redo`
+on the left bottom row, `Esc` and `Caps Word` on the left top row, plain repeatable
+arrows on `H/N/E/I`, `Home/PgDn/PgUp/End/Del` above, and `Tab` on the right outer thumb.
+Numbers puts a 3×3 numpad (`789/456/123` + `0` on right inner thumb) and arithmetic
+operators on the right hand, with matching one-shot modifiers on the left home row.
+Symbols groups all 30 non-comma/dot US symbols with `!@#$%^&*` on top, five vertical
+unshifted/shifted pairs on the left, and stacked `{}` / `()` / `[]` brackets on the right.
+
+**Bluetooth management:** hold Navigation + Symbols for Function. J/H/K select profiles 2/1/0.
+One-shot Shift + H selects profile 1 and clears its bond. The default profile after a
 settings reset is 0. The host sees the keyboard as **HK Sweep**.
 
-**Bootloader:** double-reset the controller physically. The current six-layer
+**Bootloader:** double-reset the controller physically. The current five-layer
 layout does not bind bootloader entry to a typing key.
 
 ## 5. Verify
@@ -315,7 +328,8 @@ exercise the portable travel-sleep/wake state machines and live preview.
 The optional standalone right-USB check uses `SWEEP_RIGHT_USB_TEST_BUILD_DIR`.
 
 After flashing, test all 34 positions, thumb taps/holds, typing combos,
-home-row modifiers, Mouse toggle/movement/scrolling/buttons, USB output, and BLE output.
+home-row modifiers, inner-thumb language switching, Mouse toggle/movement/scrolling/buttons,
+USB output, and BLE output.
 For travel mode, disconnect USB and test each half independently: a short hold
 must not sleep/wake it; an extra key must cancel; the one-second chord followed
 by release must sleep/wake it. USB plus reset recovers a travel-locked half.

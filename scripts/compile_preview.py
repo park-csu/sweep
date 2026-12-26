@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile the editable six-layer preview into a ZMK v0.3 keymap."""
+"""Compile the editable five-layer preview into a ZMK v0.3 keymap."""
 import argparse
 from hashlib import sha256
 import json
@@ -14,7 +14,7 @@ except ModuleNotFoundError:
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "layouts/preview"
 DESTINATION = ROOT / "config/holykeebs_sweep.keymap"
-NODES = ("BASE", "FUN", "SYM", "NAV", "NUM", "MOUSE")
+NODES = ("BASE", "FUN", "SYM", "NAV", "NUM")
 QMK_CODES = {
     "SPC": "SPACE", "ENT": "ENTER", "BSPC": "BSPC", "QUOT": "SQT",
     "COMM": "COMMA", "DOT": "DOT", "SLSH": "FSLH", "PSCR": "PSCRN",
@@ -22,12 +22,7 @@ QMK_CODES = {
     "LCTL": "LCTRL", "LSFT": "LSHIFT", "LALT": "LALT", "LGUI": "LGUI",
 }
 QMK_MODS = {"LSFT": "LSHIFT", "LCTL": "LCTRL", "LALT": "LALT", "LGUI": "LGUI"}
-MOUSE = {"MS_L": "&mmv MOVE_LEFT", "MS_D": "&mmv MOVE_DOWN",
-         "MS_U": "&mmv MOVE_UP", "MS_R": "&mmv MOVE_RIGHT",
-         "BTN1": "&mkp LCLK", "BTN2": "&mkp RCLK", "BTN3": "&mkp MCLK"}
-MOUSE_ACTIONS = {"&mmv": {"MOVE_LEFT", "MOVE_DOWN", "MOVE_UP", "MOVE_RIGHT"},
-                 "&msc": {"SCRL_UP", "SCRL_DOWN", "SCRL_LEFT", "SCRL_RIGHT"},
-                 "&mkp": {"LCLK", "MCLK", "RCLK"}}
+STICKY_MODS = {"LGUI", "LALT", "LCTRL", "LSHIFT"}
 COLEMAK_TO_QWERTY = dict(zip(
     "QWFPGJLUY;ARSTDHNEIOZXCVBKM,./'",
     "QWERTYUIOPASDFGHJKL;ZXCVBNM,./'"))
@@ -105,7 +100,7 @@ def generate(source=SOURCE):
     paths = sorted(source.glob("[0-9][0-9]-*.json"))
     layers = [preview.read_layer(path) for path in paths]
     if tuple(layer["node"] for layer in layers) != NODES:
-        raise ValueError("Expected BASE, FUN, SYM, NAV, NUM, MOUSE in that order")
+        raise ValueError("Expected BASE, FUN, SYM, NAV, NUM in that order")
     base_metadata = json.loads(paths[0].read_text())[0]
     settings = base_metadata["preview"]
     host = settings["host_layout"]
@@ -116,9 +111,8 @@ def generate(source=SOURCE):
     for layer in layers:
         by_xy = {(key["x"], key["y"]): key for key in layer["keys"]}
         layer["keys"] = [by_xy[(position["x"], position["y"])] for position in geometry]
-    defaults = policy(settings["timing"])
-    behaviors = [("b_mt", "base_mod_tap", defaults, "kp")]
-    registered = {("kp", defaults): "b_mt"}
+    behaviors = []
+    registered = {}
 
     def register(key, kind, node):
         config = dict(key.get("tap_hold", settings["timing"]))
@@ -159,25 +153,29 @@ def generate(source=SOURCE):
             if value.startswith("&mt "):
                 _, modifier, tap = value.split()
                 return f"&{register(key, 'kp', node)} {modifier} {host_code(tap, host)}"
+            if value.startswith("&lt "):
+                _, layer_name, tap = value.split()
+                layer_node = layer_name.removeprefix("L_")
+                if layer_node not in NODES:
+                    raise ValueError(f"Unknown layer in {value}")
+                return f"&{register(key, 'mo', node)} L_{layer_node} {host_code(tap, host)}"
+            if value.startswith("&sk "):
+                parts = value.split()
+                if len(parts) != 2 or parts[1] not in STICKY_MODS:
+                    raise ValueError(f"Unsupported sticky modifier: {value}")
+                return value
             if value.startswith("&kp "):
                 return "&kp " + host_code(value[4:], host)
-            parts = value.split()
-            if len(parts) == 2 and parts[0] in MOUSE_ACTIONS and parts[1] in MOUSE_ACTIONS[parts[0]]:
+            if value in {"&none", "&trans", "&caps_word"}:
                 return value
-            if value == "&to 0":
-                return value
-            if value.startswith(("&bt ", "&bt_sel1_clr")) or value == "&none":
+            if value.startswith(("&bt ", "&bt_sel1_clr")):
                 return value
             raise ValueError(f"Unsupported ZMK binding: {value}")
         value = key["qmk"].replace(" ", "")
         if value == "KC_NO":
             return "&none"
-        if value.removeprefix("KC_") in MOUSE:
-            return MOUSE[value[3:]]
-        if value in {"MT_Z", "MT_X", "MT_C"}:
-            tap = value[-1]
-            modifier = {"Z": "LGUI", "X": "LALT", "C": "LCTRL"}[tap]
-            return f"&{register(key, 'kp', node)} {modifier} {host_code(tap, host)}"
+        if value == "KC_TRNS":
+            return "&trans"
         match = re.fullmatch(r"(LSFT|LCTL|LALT|LGUI)_T\((KC_\w+)\)", value)
         if match:
             return f"&{register(key, 'kp', node)} {QMK_MODS[match[1]]} {host_code(code(match[2]), host)}"
@@ -189,6 +187,11 @@ def generate(source=SOURCE):
         return "&kp " + host_code(code(value), host)
 
     layer_bindings = [[binding(key, layer["node"]) for key in layer["keys"]] for layer in layers]
+    uses_sticky = any(b.startswith("&sk ") for row in layer_bindings for b in row)
+    uses_caps_word = (
+        any(b == "&caps_word" for row in layer_bindings for b in row)
+        or any(combo.get("action") == "Caps Word" for combo in base_metadata["combos"])
+    )
     out = [
         "// Generated by scripts/compile_preview.py; edit layouts/preview/*.json.",
         ("// QWERTY-position keycodes: the host applies standard Colemak."
@@ -201,17 +204,48 @@ def generate(source=SOURCE):
         "#include <behaviors.dtsi>",
         "#include <dt-bindings/zmk/keys.h>",
         "#include <dt-bindings/zmk/bt.h>",
-        "#include <dt-bindings/zmk/mouse.h>",
         "#include <dt-bindings/zmk/modifiers.h>",
         "",
         *[f"#define L_{node} {index}" for index, node in enumerate(NODES)],
         "",
+    ]
+    if uses_sticky:
+        sticky_ms = settings.get("sticky_release_ms", 1000)
+        out += [
+            "&sk {",
+            f"    release-after-ms = <{sticky_ms}>;",
+            "    quick-release;",
+            "    ignore-modifiers;",
+            "};",
+            "",
+        ]
+    if uses_caps_word:
+        continue_keys = "UNDERSCORE MINUS BACKSPACE DELETE"
+        if host == "colemak":
+            continue_keys += " SEMI"
+        out += [
+            "&caps_word {",
+            f"    continue-list = <{continue_keys}>;",
+            "};",
+            "",
+        ]
+    out += [
         "/ {",
         "    behaviors {",
     ]
     for label, name, timing, hold in behaviors:
         out += hold_tap(label, name, timing, hold)
     out += hold_tap("ctap", "combo_tap", ("tap-preferred", 150, 0), "none")
+    if any(combo.get("type") == "key_tap" for combo in base_metadata["combos"]):
+        out += [
+            "        language_switch: language_switch {",
+            '            compatible = "zmk,behavior-macro";',
+            "            #binding-cells = <0>;",
+            "            wait-ms = <0>;",
+            "            tap-ms = <20>;",
+            "            bindings = <&macro_tap>, <&kp LS(SPACE)>;",
+            "        };",
+        ]
     out += [
         "        bt_clear1: bt_clear1 {",
         '            compatible = "zmk,behavior-macro";',
@@ -227,29 +261,65 @@ def generate(source=SOURCE):
         "            mods = <MOD_LSFT>;",
         "        };",
         "    };",
+    ]
+    conditional = settings.get("conditional_layers", [])
+    if conditional:
+        out += [
+            "    conditional_layers {",
+            '        compatible = "zmk,conditional-layers";',
+        ]
+        for rule in conditional:
+            if_layers = rule.get("if_layers", [])
+            then_layer = rule.get("then_layer")
+            if (len(if_layers) < 2 or any(layer not in NODES for layer in if_layers)
+                    or then_layer not in NODES):
+                raise ValueError(f"Invalid conditional layer rule: {rule}")
+            rule_name = rule.get("name", f"tri_{then_layer.lower()}")
+            out += [
+                f"        {rule_name} {{",
+                "            if-layers = <" + " ".join(f"L_{n}" for n in if_layers) + ">;",
+                f"            then-layer = <L_{then_layer}>;",
+                "        };",
+            ]
+        out += ["    };"]
+    out += [
         "    combos {",
         '        compatible = "zmk,combos";',
     ]
     alpha_positions = {key["primary"].split(" / ")[0]: index
                        for index, key in enumerate(layers[0]["keys"][:30])}
     combo_codes = {"Esc": "ESC", "!": "EXCL", "Caps Lock": "CAPS"}
-    toggle_count = 0
+    language_switch_count = 0
     for index, combo in enumerate(base_metadata["combos"]):
-        if combo.get("type") == "layer_toggle":
+        if combo.get("type") == "key_tap":
             timeout = combo.get("timeout_ms")
-            if (combo.get("layers") != ["BASE", "MOUSE"] or combo.get("tap_only") is not False
-                    or combo.get("key_positions") != [30, 33]
-                    or combo.get("layer") != "MOUSE" or combo.get("action") != "Toggle Mouse"
-                    or combo.get("keys") != ["Bksp", "Space"] or not combo.get("thumb_chord")
+            if (combo.get("layers") != ["BASE"] or combo.get("tap_only") is not False
+                    or combo.get("key_positions") != [31, 32]
+                    or combo.get("keycode") != "LS(SPACE)" or combo.get("action") != "Shift+Space"
+                    or combo.get("keys") != ["Enter", "Space"] or not combo.get("thumb_chord")
                     or not isinstance(timeout, int) or isinstance(timeout, bool) or timeout <= 0):
-                raise ValueError("Unsupported layer-toggle combo metadata")
-            toggle_count += 1
-            if toggle_count > 1:
-                raise ValueError("Only one Mouse layer-toggle combo is supported")
+                raise ValueError("Unsupported key-tap combo metadata")
+            language_switch_count += 1
+            if language_switch_count > 1:
+                raise ValueError("Only one language-switch combo is supported")
             out += [
-                "        mouse_toggle_combo {", f"            timeout-ms = <{timeout}>;",
-                "            key-positions = <30 33>;", "            layers = <L_BASE L_MOUSE>;",
-                "            slow-release;", "            bindings = <&tog L_MOUSE>;",
+                "        language_switch_combo {", f"            timeout-ms = <{timeout}>;",
+                "            key-positions = <31 32>;", "            layers = <L_BASE>;",
+                "            slow-release;", "            bindings = <&language_switch>;",
+                "        };",
+            ]
+            continue
+        if combo.get("action") == "Caps Word":
+            if combo.get("layers") != ["BASE"]:
+                raise ValueError("Caps Word combo must be Base-only")
+            positions = " ".join(str(alpha_positions[key]) for key in combo["keys"])
+            out += [
+                f"        caps_word_combo_{index} {{",
+                f"            timeout-ms = <{settings['timing']['combo_term_ms']}>;",
+                f"            key-positions = <{positions}>;",
+                "            layers = <L_BASE>;",
+                "            slow-release;",
+                "            bindings = <&caps_word>;",
                 "        };",
             ]
             continue
